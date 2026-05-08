@@ -1,0 +1,146 @@
+{
+  "vsm": [
+    {
+      "qid": "K5",
+      "category": "keyword",
+      "query": "deep learning",
+      "P@10": 0.3,
+      "AP": 0.28547975399456393,
+      "challenge": "Strong bigram signal but 'learning' alone is one of the most frequent terms in the corpus \u2014 models must lean on co-occurrence rather than single-term IDF. 'Deep learning' also stems oddly ('deep'+'learn').",
+      "n_relevant": 34,
+      "top5_titles": [
+        "Deep Learning in Industrial Internet of Things: Potentials, Challenges, and Emerging Applications",
+        "Edge Intelligence: Paving the Last Mile of Artificial Intelligence with Edge Computing",
+        "QAISim: A Toolkit for Modeling and Simulation of AI in Quantum Cloud Computing Environments",
+        "Multi-agent Reinforcement Learning-based In-place Scaling Engine for Edge-cloud Systems",
+        "Entangling Disciplines: Causality, Entropy and Time-Travel Paradoxes on a Quantum Computer"
+      ],
+      "top5_relevant_flags": [
+        true,
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "qid": "N2",
+      "category": "natural_language",
+      "query": "What are the main challenges of cloud computing security?",
+      "P@10": 0.4,
+      "AP": 0.27080265242414797,
+      "challenge": "Long question with many filler words; legitimate hits use diverse vocabulary (privacy, trust, threats, confidential, untrusted).",
+      "n_relevant": 27,
+      "top5_titles": [
+        "Research Challenges for Enterprise Cloud Computing",
+        "Emerging Security Challenges of Cloud Virtual Infrastructure",
+        "Towards Confidential Computing: A Secure Cloud Architecture for Big Data Analytics and AI",
+        "Cybersecurity: Past, Present and Future",
+        "Ontological Approach toward Cybersecurity in Cloud Computing"
+      ],
+      "top5_relevant_flags": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ]
+    }
+  ],
+  "bm25": [
+    {
+      "qid": "A5",
+      "category": "ambiguous",
+      "query": "network",
+      "P@10": 0.4,
+      "AP": 0.42162226300307715,
+      "challenge": "Extreme polysemy. Without context, lexical models will reward any frequent occurrence. Filters out neural-network and pure-social-network docs.",
+      "n_relevant": 77,
+      "top5_titles": [
+        "Multi-layered Social Networks",
+        "AWS VPC Networking for Kubernetes",
+        "Optimizing Distributed Networking with Big Data Scheduling and Cloud Computing",
+        "An Introductory Review of Spiking Neural Network and Artificial Neural Network: From Biological Intelligence to Artificial Intelligence",
+        "PiChu: Accelerating Block Broadcasting in Blockchain Networks with Pipelining and Chunking"
+      ],
+      "top5_relevant_flags": [
+        false,
+        true,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "qid": "K5",
+      "category": "keyword",
+      "query": "deep learning",
+      "P@10": 0.6,
+      "AP": 0.4476004071779608,
+      "challenge": "Strong bigram signal but 'learning' alone is one of the most frequent terms in the corpus \u2014 models must lean on co-occurrence rather than single-term IDF. 'Deep learning' also stems oddly ('deep'+'learn').",
+      "n_relevant": 34,
+      "top5_titles": [
+        "Deep Learning in Industrial Internet of Things: Potentials, Challenges, and Emerging Applications",
+        "GitHub README: owainlewis/awesome-artificial-intelligence",
+        "GitHub README: steven2358/awesome-blockchain-ai",
+        "Edge Intelligence: Paving the Last Mile of Artificial Intelligence with Edge Computing",
+        "GitHub README: jivoi/awesome-ml-for-cybersecurity"
+      ],
+      "top5_relevant_flags": [
+        true,
+        true,
+        false,
+        true,
+        true
+      ]
+    }
+  ],
+  "embedding": [
+    {
+      "qid": "A5",
+      "category": "ambiguous",
+      "query": "network",
+      "P@10": 0.3,
+      "AP": 0.4107681746194014,
+      "challenge": "Extreme polysemy. Without context, lexical models will reward any frequent occurrence. Filters out neural-network and pure-social-network docs.",
+      "n_relevant": 77,
+      "top5_titles": [
+        "Quantifying Social Network Dynamics",
+        "Label-dependent Feature Extraction in Social Networks for Node Classification",
+        "Multi-layered Social Networks",
+        "Optimizing Distributed Networking with Big Data Scheduling and Cloud Computing",
+        "An Introductory Review of Spiking Neural Network and Artificial Neural Network: From Biological Intelligence to Artificial Intelligence"
+      ],
+      "top5_relevant_flags": [
+        false,
+        false,
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "qid": "N2",
+      "category": "natural_language",
+      "query": "What are the main challenges of cloud computing security?",
+      "P@10": 0.4,
+      "AP": 0.27351556924874026,
+      "challenge": "Long question with many filler words; legitimate hits use diverse vocabulary (privacy, trust, threats, confidential, untrusted).",
+      "n_relevant": 27,
+      "top5_titles": [
+        "Research Challenges for Enterprise Cloud Computing",
+        "Emerging Security Challenges of Cloud Virtual Infrastructure",
+        "Towards Confidential Computing: A Secure Cloud Architecture for Big Data Analytics and AI",
+        "SLA-Oriented Resource Provisioning for Cloud Computing: Challenges, Architecture, and Solutions",
+        "Ontological Approach toward Cybersecurity in Cloud Computing"
+      ],
+      "top5_relevant_flags": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ]
+    }
+  ]
+}
