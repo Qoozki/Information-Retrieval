@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Retrieva — LLM-Augmented Retrieval Workbench</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,700;9..144,900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+  <style>
+    .llm-toggle-row { display:flex; align-items:center; gap:10px; margin-top:10px; }
+    .llm-toggle-row label { font-size:.85rem; color:var(--ink-soft,#666); cursor:pointer; }
+    .llm-panel { background:#f8f9ff; border:1px solid #d0d8ff; border-radius:10px; padding:18px 22px; margin-bottom:18px; }
+    .llm-panel h4 { margin:0 0 6px; font-size:.8rem; text-transform:uppercase; letter-spacing:.08em; color:#4a5fa8; }
+    .llm-rewrite-chip { display:inline-block; background:#e8eeff; border-radius:6px; padding:3px 10px;
+                         font-family:'JetBrains Mono',monospace; font-size:.8rem; color:#2a3a8a; }
+    .llm-arrow { color:#999; font-size:.8rem; }
+    .llm-summary-text { line-height:1.6; font-size:.92rem; color:#333; margin:0; }
+    .badge-llm { background:#4a5fa8; color:#fff; font-size:.7rem; border-radius:4px; padding:1px 6px; margin-left:6px; }
+    .toggle-switch { position:relative; display:inline-block; width:38px; height:20px; }
+    .toggle-switch input { opacity:0; width:0; height:0; }
+    .toggle-slider { position:absolute; cursor:pointer; top:0;left:0;right:0;bottom:0;
+                     background:#ccc; border-radius:20px; transition:.3s; }
+    .toggle-slider:before { position:absolute; content:""; height:14px; width:14px;
+                            left:3px; bottom:3px; background:#fff; border-radius:50%; transition:.3s; }
+    .toggle-switch input:checked + .toggle-slider { background:#4a5fa8; }
+    .toggle-switch input:checked + .toggle-slider:before { transform:translateX(18px); }
+  </style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="masthead__left">
+    <div class="logo-mark">R</div>
+    <div class="logo-text">
+      <h1>Retrieva <span class="badge-llm">LLM+</span></h1>
+      <p>Milestone 3 · {{ num_docs }} documents · Query Rewriting + Summarization</p>
+    </div>
+  </div>
+  <nav class="masthead__nav">
+    <a href="/">Search</a>
+    <a href="/evaluation">Evaluation</a>
+  </nav>
+</header>
+
+<main class="container">
+  <section class="search-block">
+    <div class="search-row">
+      <input type="text" id="query"
+             placeholder='Try: "smart contract" blockchain · machne lerning · IoT security · NLP transformers'
+             autocomplete="off" autofocus />
+      <select id="model" aria-label="Retrieval model">
+        {% for opt in model_options %}
+          <option value="{{ opt.key }}" {% if opt.key == 'bm25' %}selected{% endif %}>{{ opt.label }}</option>
+        {% endfor %}
+      </select>
+      <button id="searchBtn">Search</button>
+    </div>
+    <div class="llm-toggle-row">
+      <label class="toggle-switch">
+        <input type="checkbox" id="useLLM" checked />
+        <span class="toggle-slider"></span>
+      </label>
+      <label for="useLLM">LLM Augmentation (Query Rewriting + Result Summarization)</label>
+    </div>
+    <p class="hints">
+      <span class="hint-pill">🔄 query rewriting</span>
+      <span class="hint-pill">✨ AI summary</span>
+      <span class="hint-pill">spelling correction</span>
+      <span class="hint-pill">abbreviation expansion</span>
+      <span class="hint-pill">case-insensitive</span>
+      <span class="hint-pill">"phrase matching"</span>
+    </p>
+  </section>
+
+  <section id="notes" class="notes hidden"></section>
+
+  <!-- LLM Rewrite Panel -->
+  <section id="rewritePanel" class="llm-panel hidden">
+    <h4>🔄 Strategy 1 — Query Rewriting</h4>
+    <div>
+      <span class="llm-rewrite-chip" id="rewriteOrig"></span>
+      <span class="llm-arrow"> → </span>
+      <span class="llm-rewrite-chip" id="rewriteNew"></span>
+    </div>
+  </section>
+
+  <!-- LLM Summary Panel -->
+  <section id="summaryPanel" class="llm-panel hidden">
+    <h4>✨ Strategy 2 — AI Result Summary</h4>
+    <p class="llm-summary-text" id="summaryText"></p>
+  </section>
+
+  <section id="resultsHeader" class="results-header hidden">
+    <span class="results-header__count" id="rcount"></span>
+    <span class="results-header__model" id="rmodel"></span>
+  </section>
+
+  <section id="results" class="results"></section>
+
+  <section id="empty" class="empty">
+    <h2>LLM-Augmented · Ten Top Hits</h2>
+    <p>Type a query above, choose a model, hit <kbd>Enter</kbd>.</p>
+    <div class="model-cards">
+      <div class="model-card">
+        <h3>Strategy 1</h3>
+        <p><strong>Query Rewriting</strong> — sends your raw query to the LLM and retrieves with a cleaner, keyword-rich version.</p>
+      </div>
+      <div class="model-card">
+        <h3>Strategy 2</h3>
+        <p><strong>Result Summarization</strong> — after retrieval, the LLM writes a 2–3 sentence synthesis of the top-10 documents.</p>
+      </div>
+      <div class="model-card">
+        <h3>Toggle</h3>
+        <p>Use the toggle to compare LLM-augmented vs. baseline retrieval side-by-side.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <span>Retrieva · Milestone 3 LLM-Augmented IR</span>
+  <span>VSM · BM25 · LSI + Claude Sonnet</span>
+</footer>
+
+<template id="resultTpl">
+  <article class="result">
+    <header class="result__head">
+      <span class="result__rank"></span>
+      <span class="result__theme"></span>
+      <span class="result__type"></span>
+      <span class="result__score"></span>
+    </header>
+    <h3 class="result__title"><a target="_blank" rel="noopener noreferrer"></a></h3>
+    <p class="result__snippet"></p>
+    <a class="result__link" target="_blank" rel="noopener noreferrer"></a>
+  </article>
+</template>
+
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
