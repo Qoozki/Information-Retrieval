@@ -1,0 +1,3955 @@
+{
+  "summary_baseline": {
+    "vsm": {
+      "P@10": 0.66,
+      "Recall@10": 0.20230416539241625,
+      "MAP": 0.507310069114279
+    },
+    "bm25": {
+      "P@10": 0.8300000000000001,
+      "Recall@10": 0.26185405286877433,
+      "MAP": 0.6345912307158253
+    },
+    "embedding": {
+      "P@10": 0.6749999999999999,
+      "Recall@10": 0.20538822581084198,
+      "MAP": 0.5208079266926466
+    }
+  },
+  "summary_llm": {
+    "vsm": {
+      "P@10": 0.605,
+      "Recall@10": 0.18789759806428366,
+      "MAP": 0.4507416754246247
+    },
+    "bm25": {
+      "P@10": 0.795,
+      "Recall@10": 0.24440592399601307,
+      "MAP": 0.6250487923896524
+    },
+    "embedding": {
+      "P@10": 0.635,
+      "Recall@10": 0.1968567935874126,
+      "MAP": 0.4710466887395617
+    }
+  },
+  "all_rows": [
+    {
+      "qid": "K1",
+      "category": "keyword",
+      "query": "smart contract blockchain",
+      "model": "vsm",
+      "model_name": "VSM (TF-IDF + Cosine)",
+      "AP_baseline": 0.7549673571905586,
+      "AP_llm": 0.6900742273121715,
+      "delta_AP": -0.06489312987838713,
+      "P10_baseline": 1.0,
+      "P10_llm": 0.8,
+      "delta_P10": -0.19999999999999996,
+      "expanded_baseline": "smart contract blockchain",
+      "expanded_llm": "smart contract blockchain blockchain smart contracts decentralized autonomous organizations",
+      "top5_titles_baseline": [
+        "Interacting with the Internet of Things using Smart Contracts and Blockchain Technologies",
+        "SoK: Security and Privacy of AI Agents for Blockchain",
+        "SmartOil: Blockchain and smart contract-based oil supply chain management",
+        "Digital Twins and Blockchain for IoT Management",
+        "Customer Data Sharing Platform: A Blockchain-Based Shopping Cart"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "Interacting with the Internet of Things using Smart Contracts and Blockchain Technologies",
+        "SoK: Security and Privacy of AI Agents for Blockchain",
+        "Decentralized &amp; Collaborative AI on Blockchain",
+        "SmartOil: Blockchain and smart contract-based oil supply chain management",
+        "BlendMAS: A BLockchain-ENabled Decentralized Microservices Architecture for Smart Public Safety"
+      ],
+      "top5_relevant_llm": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "qid": "K1",
+      "category": "keyword",
+      "query": "smart contract blockchain",
+      "model": "bm25",
+      "model_name": "BM25 (Okapi)",
+      "AP_baseline": 0.9837845353696298,
+      "AP_llm": 0.940352069078019,
+      "delta_AP": -0.043432466291610794,
+      "P10_baseline": 1.0,
+      "P10_llm": 1.0,
+      "delta_P10": 0.0,
+      "expanded_baseline": "smart contract blockchain",
+      "expanded_llm": "smart contract blockchain blockchain smart contracts decentralized autonomous organizations",
+      "top5_titles_baseline": [
+        "Interacting with the Internet of Things using Smart Contracts and Blockchain Technologies",
+        "SmartOil: Blockchain and smart contract-based oil supply chain management",
+        "SoK: Security and Privacy of AI Agents for Blockchain",
+        "GitHub README: rust-in-blockchain/awesome-blockchain-rust",
+        "Blockchain Education Platforms with Job Placement"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "Interacting with the Internet of Things using Smart Contracts and Blockchain Technologies",
+        "Blockchain Education Platforms with Job Placement",
+        "SmartOil: Blockchain and smart contract-based oil supply chain management",
+        "GitHub README: steven2358/awesome-blockchain-ai",
+        "GitHub README: rust-in-blockchain/awesome-blockchain-rust"
+      ],
+      "top5_relevant_llm": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "qid": "K1",
+      "category": "keyword",
+      "query": "smart contract blockchain",
+      "model": "embedding",
+      "model_name": "Embedding (LSI / SVD-300)",
+      "AP_baseline": 0.780728896152838,
+      "AP_llm": 0.7312254582996071,
+      "delta_AP": -0.04950343785323097,
+      "P10_baseline": 1.0,
+      "P10_llm": 0.9,
+      "delta_P10": -0.09999999999999998,
+      "expanded_baseline": "smart contract blockchain",
+      "expanded_llm": "smart contract blockchain blockchain smart contracts decentralized autonomous organizations",
+      "top5_titles_baseline": [
+        "Interacting with the Internet of Things using Smart Contracts and Blockchain Technologies",
+        "XBlock-ETH: Extracting and Exploring Blockchain Data From Ethereum",
+        "SmartOil: Blockchain and smart contract-based oil supply chain management",
+        "SoK: Security and Privacy of AI Agents for Blockchain",
+        "A Time-Bound Signature Scheme for Blockchains"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "Interacting with the Internet of Things using Smart Contracts and Blockchain Technologies",
+        "SmartOil: Blockchain and smart contract-based oil supply chain management",
+        "Decentralized &amp; Collaborative AI on Blockchain",
+        "SoK: Security and Privacy of AI Agents for Blockchain",
+        "BlendMAS: A BLockchain-ENabled Decentralized Microservices Architecture for Smart Public Safety"
+      ],
+      "top5_relevant_llm": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "qid": "K2",
+      "category": "keyword",
+      "query": "kubernetes docker container",
+      "model": "vsm",
+      "model_name": "VSM (TF-IDF + Cosine)",
+      "AP_baseline": 0.7641863239386459,
+      "AP_llm": 0.7229558839468468,
+      "delta_AP": -0.041230439991799095,
+      "P10_baseline": 0.9,
+      "P10_llm": 0.9,
+      "delta_P10": 0.0,
+      "expanded_baseline": "kubernetes docker container",
+      "expanded_llm": "kubernetes docker container container orchestration docker kubernetes cluster management",
+      "top5_titles_baseline": [
+        "\ud83d\udc33 The Tale of Docker the Magic Whale \ud83d\udc33",
+        "\ud83d\ude80 Day 10 of My Cloud Journey: Setting Up Kubernetes with Kind & kubectl on AWS EC2",
+        "GitHub README: devtoolsd/awesome-cloud",
+        "GitHub README: AcalephStorage/awesome-devops",
+        "AWS VPC Networking for Kubernetes"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "\ud83d\udc33 The Tale of Docker the Magic Whale \ud83d\udc33",
+        "\ud83d\ude80 Day 10 of My Cloud Journey: Setting Up Kubernetes with Kind & kubectl on AWS EC2",
+        "GitHub README: devtoolsd/awesome-cloud",
+        "AWS VPC Networking for Kubernetes",
+        "GitHub README: AcalephStorage/awesome-devops"
+      ],
+      "top5_relevant_llm": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "qid": "K2",
+      "category": "keyword",
+      "query": "kubernetes docker container",
+      "model": "bm25",
+      "model_name": "BM25 (Okapi)",
+      "AP_baseline": 0.7465536727328609,
+      "AP_llm": 0.7763623287621695,
+      "delta_AP": 0.0298086560293086,
+      "P10_baseline": 0.8,
+      "P10_llm": 0.8,
+      "delta_P10": 0.0,
+      "expanded_baseline": "kubernetes docker container",
+      "expanded_llm": "kubernetes docker container container orchestration docker kubernetes cluster management",
+      "top5_titles_baseline": [
+        "\ud83d\udc33 The Tale of Docker the Magic Whale \ud83d\udc33",
+        "GitHub README: devtoolsd/awesome-cloud",
+        "GitHub README: AcalephStorage/awesome-devops",
+        "GitHub README: awesome-soft/awesome-devops",
+        "GitHub README: wmariuss/awesome-devops"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "GitHub README: devtoolsd/awesome-cloud",
+        "\ud83d\udc33 The Tale of Docker the Magic Whale \ud83d\udc33",
+        "GitHub README: wmariuss/awesome-devops",
+        "GitHub README: awesome-soft/awesome-devops",
+        "GitHub README: AcalephStorage/awesome-devops"
+      ],
+      "top5_relevant_llm": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "qid": "K2",
+      "category": "keyword",
+      "query": "kubernetes docker container",
+      "model": "embedding",
+      "model_name": "Embedding (LSI / SVD-300)",
+      "AP_baseline": 0.7762970179580981,
+      "AP_llm": 0.7588268745862309,
+      "delta_AP": -0.017470143371867253,
+      "P10_baseline": 0.9,
+      "P10_llm": 1.0,
+      "delta_P10": 0.09999999999999998,
+      "expanded_baseline": "kubernetes docker container",
+      "expanded_llm": "kubernetes docker container container orchestration docker kubernetes cluster management",
+      "top5_titles_baseline": [
+        "\ud83d\udc33 The Tale of Docker the Magic Whale \ud83d\udc33",
+        "\ud83d\ude80 Day 10 of My Cloud Journey: Setting Up Kubernetes with Kind & kubectl on AWS EC2",
+        "GitHub README: devtoolsd/awesome-cloud",
+        "GitHub README: wmariuss/awesome-devops",
+        "GitHub README: awesome-soft/awesome-devops"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "\ud83d\udc33 The Tale of Docker the Magic Whale \ud83d\udc33",
+        "GitHub README: devtoolsd/awesome-cloud",
+        "GitHub README: wmariuss/awesome-devops",
+        "\ud83d\ude80 Day 10 of My Cloud Journey: Setting Up Kubernetes with Kind & kubectl on AWS EC2",
+        "GitHub README: awesome-soft/awesome-devops"
+      ],
+      "top5_relevant_llm": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "qid": "K3",
+      "category": "keyword",
+      "query": "intrusion detection system",
+      "model": "vsm",
+      "model_name": "VSM (TF-IDF + Cosine)",
+      "AP_baseline": 0.3597491579562274,
+      "AP_llm": 0.3286436315644653,
+      "delta_AP": -0.031105526391762117,
+      "P10_baseline": 0.5,
+      "P10_llm": 0.4,
+      "delta_P10": -0.09999999999999998,
+      "expanded_baseline": "intrusion detection system",
+      "expanded_llm": "intrusion detection system network security system\nintrusion prevention system\ncybersecurity solution",
+      "top5_titles_baseline": [
+        "Towards Autonomous Cybersecurity: An Intelligent AutoML Framework for Autonomous Intrusion Detection",
+        "Applications of Artificial Intelligence Techniques to Combating Cyber Crimes: A Review",
+        "Cybersecurity for Autonomous Vehicles",
+        "Graph Mining for Cybersecurity: A Survey",
+        "GitHub README: jivoi/awesome-ml-for-cybersecurity"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        false,
+        true,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "Towards Autonomous Cybersecurity: An Intelligent AutoML Framework for Autonomous Intrusion Detection",
+        "Cybersecurity for Autonomous Vehicles",
+        "Graph Mining for Cybersecurity: A Survey",
+        "Applications of Artificial Intelligence Techniques to Combating Cyber Crimes: A Review",
+        "Towards a Systematic View on Cybersecurity Ecology"
+      ],
+      "top5_relevant_llm": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "qid": "K3",
+      "category": "keyword",
+      "query": "intrusion detection system",
+      "model": "bm25",
+      "model_name": "BM25 (Okapi)",
+      "AP_baseline": 0.534970989019045,
+      "AP_llm": 0.6280576777045476,
+      "delta_AP": 0.09308668868550252,
+      "P10_baseline": 0.9,
+      "P10_llm": 0.9,
+      "delta_P10": 0.0,
+      "expanded_baseline": "intrusion detection system",
+      "expanded_llm": "intrusion detection system network security system\nintrusion prevention system\ncybersecurity solution",
+      "top5_titles_baseline": [
+        "Towards Autonomous Cybersecurity: An Intelligent AutoML Framework for Autonomous Intrusion Detection",
+        "GitHub README: jivoi/awesome-ml-for-cybersecurity",
+        "Applications of Artificial Intelligence Techniques to Combating Cyber Crimes: A Review",
+        "Cybersecurity for Autonomous Vehicles",
+        "Graph Mining for Cybersecurity: A Survey"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "Towards Autonomous Cybersecurity: An Intelligent AutoML Framework for Autonomous Intrusion Detection",
+        "Cybersecurity for Autonomous Vehicles",
+        "GitHub README: jivoi/awesome-ml-for-cybersecurity",
+        "Graph Mining for Cybersecurity: A Survey",
+        "Applications of Artificial Intelligence Techniques to Combating Cyber Crimes: A Review"
+      ],
+      "top5_relevant_llm": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "qid": "K3",
+      "category": "keyword",
+      "query": "intrusion detection system",
+      "model": "embedding",
+      "model_name": "Embedding (LSI / SVD-300)",
+      "AP_baseline": 0.39102224363793675,
+      "AP_llm": 0.353847163892117,
+      "delta_AP": -0.03717507974581974,
+      "P10_baseline": 0.5,
+      "P10_llm": 0.4,
+      "delta_P10": -0.09999999999999998,
+      "expanded_baseline": "intrusion detection system",
+      "expanded_llm": "intrusion detection system network security system\nintrusion prevention system\ncybersecurity solution",
+      "top5_titles_baseline": [
+        "Towards Autonomous Cybersecurity: An Intelligent AutoML Framework for Autonomous Intrusion Detection",
+        "Applications of Artificial Intelligence Techniques to Combating Cyber Crimes: A Review",
+        "Cybersecurity for Autonomous Vehicles",
+        "GitHub README: jivoi/awesome-ml-for-cybersecurity",
+        "Graph Mining for Cybersecurity: A Survey"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        false,
+        true,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "Towards Autonomous Cybersecurity: An Intelligent AutoML Framework for Autonomous Intrusion Detection",
+        "Cybersecurity for Autonomous Vehicles",
+        "Graph Mining for Cybersecurity: A Survey",
+        "Towards a Systematic View on Cybersecurity Ecology",
+        "Space Cybersecurity Norms"
+      ],
+      "top5_relevant_llm": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "qid": "K4",
+      "category": "keyword",
+      "query": "phishing social engineering",
+      "model": "vsm",
+      "model_name": "VSM (TF-IDF + Cosine)",
+      "AP_baseline": 0.5475789018494781,
+      "AP_llm": 0.6087890599720214,
+      "delta_AP": 0.06121015812254327,
+      "P10_baseline": 0.9,
+      "P10_llm": 0.9,
+      "delta_P10": 0.0,
+      "expanded_baseline": "phishing social engineering",
+      "expanded_llm": "phishing social engineering social engineering attacks\ncyber impersonation schemes\nemail scam tactics",
+      "top5_titles_baseline": [
+        "Social engineering",
+        "AdaPhish: AI-Powered Adaptive Defense and Education Resource Against Deceptive Emails",
+        "Social Engineering in Cybersecurity: A Domain Ontology and Knowledge Graph Application Examples",
+        "\ud83e\udd16 Social Engineering in the Age of AI: New Threats, New Defenses",
+        "GitHub README: ducducuc111/Awesome-social-engineering"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "AdaPhish: AI-Powered Adaptive Defense and Education Resource Against Deceptive Emails",
+        "Social engineering",
+        "Social Engineering in Cybersecurity: A Domain Ontology and Knowledge Graph Application Examples",
+        "\ud83e\udd16 Social Engineering in the Age of AI: New Threats, New Defenses",
+        "Social Engineering Attacks on IT Helpdesks: A Defence Guide"
+      ],
+      "top5_relevant_llm": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "qid": "K4",
+      "category": "keyword",
+      "query": "phishing social engineering",
+      "model": "bm25",
+      "model_name": "BM25 (Okapi)",
+      "AP_baseline": 0.8102264774908475,
+      "AP_llm": 0.8298787296741282,
+      "delta_AP": 0.019652252183280705,
+      "P10_baseline": 1.0,
+      "P10_llm": 1.0,
+      "delta_P10": 0.0,
+      "expanded_baseline": "phishing social engineering",
+      "expanded_llm": "phishing social engineering social engineering attacks\ncyber impersonation schemes\nemail scam tactics",
+      "top5_titles_baseline": [
+        "GitHub README: eric-erki/awesome-social-engineering1",
+        "GitHub README: ducducuc111/Awesome-social-engineering",
+        "GitHub README: paulveillard/cybersecurity-social-engineering",
+        "GitHub README: giuliacassara/awesome-social-engineering",
+        "GitHub README: whoami-chmod777/Awesome-Social-Engineering"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "\ud83e\udd16 Social Engineering in the Age of AI: New Threats, New Defenses",
+        "Social Engineering Attacks on IT Helpdesks: A Defence Guide",
+        "Project Compass: Europol Dismantles The Com Teen Cybercrime Network",
+        "GitHub README: ducducuc111/Awesome-social-engineering",
+        "GitHub README: eric-erki/awesome-social-engineering1"
+      ],
+      "top5_relevant_llm": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "qid": "K4",
+      "category": "keyword",
+      "query": "phishing social engineering",
+      "model": "embedding",
+      "model_name": "Embedding (LSI / SVD-300)",
+      "AP_baseline": 0.4950710351141133,
+      "AP_llm": 0.6479848184394628,
+      "delta_AP": 0.15291378332534944,
+      "P10_baseline": 0.5,
+      "P10_llm": 0.8,
+      "delta_P10": 0.30000000000000004,
+      "expanded_baseline": "phishing social engineering",
+      "expanded_llm": "phishing social engineering social engineering attacks\ncyber impersonation schemes\nemail scam tactics",
+      "top5_titles_baseline": [
+        "Social engineering",
+        "AdaPhish: AI-Powered Adaptive Defense and Education Resource Against Deceptive Emails",
+        "Social Engineering in Cybersecurity: A Domain Ontology and Knowledge Graph Application Examples",
+        "\ud83e\udd16 Social Engineering in the Age of AI: New Threats, New Defenses",
+        "Exploring the Potential of Conversational AI Support for Agent-Based Social Simulation Model Design"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "top5_titles_llm": [
+        "AdaPhish: AI-Powered Adaptive Defense and Education Resource Against Deceptive Emails",
+        "Social engineering",
+        "\ud83e\udd16 Social Engineering in the Age of AI: New Threats, New Defenses",
+        "Social Engineering in Cybersecurity: A Domain Ontology and Knowledge Graph Application Examples",
+        "Social Engineering Attacks on IT Helpdesks: A Defence Guide"
+      ],
+      "top5_relevant_llm": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "qid": "K5",
+      "category": "keyword",
+      "query": "deep learning",
+      "model": "vsm",
+      "model_name": "VSM (TF-IDF + Cosine)",
+      "AP_baseline": 0.2819830962614247,
+      "AP_llm": 0.27047097120330144,
+      "delta_AP": -0.011512125058123268,
+      "P10_baseline": 0.3,
+      "P10_llm": 0.4,
+      "delta_P10": 0.10000000000000003,
+      "expanded_baseline": "deep learning",
+      "expanded_llm": "deep learning artificial intelligence neural networks machine learning",
+      "top5_titles_baseline": [
+        "Deep Learning in Industrial Internet of Things: Potentials, Challenges, and Emerging Applications",
+        "Edge Intelligence: Paving the Last Mile of Artificial Intelligence with Edge Computing",
+        "QAISim: A Toolkit for Modeling and Simulation of AI in Quantum Cloud Computing Environments",
+        "Multi-agent Reinforcement Learning-based In-place Scaling Engine for Edge-cloud Systems",
+        "Entangling Disciplines: Causality, Entropy and Time-Travel Paradoxes on a Quantum Computer"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "top5_titles_llm": [
+        "An Introductory Review of Spiking Neural Network and Artificial Neural Network: From Biological Intelligence to Artificial Intelligence",
+        "Deep Learning in Industrial Internet of Things: Potentials, Challenges, and Emerging Applications",
+        "From Statistical Relational to Neurosymbolic Artificial Intelligence: a Survey",
+        "Watershed of Artificial Intelligence: Human Intelligence, Machine Intelligence, and Biological Intelligence",
+        "Tests of Machine Intelligence"
+      ],
+      "top5_relevant_llm": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "qid": "K5",
+      "category": "keyword",
+      "query": "deep learning",
+      "model": "bm25",
+      "model_name": "BM25 (Okapi)",
+      "AP_baseline": 0.4441037494448216,
+      "AP_llm": 0.51423987954149,
+      "delta_AP": 0.07013613009666836,
+      "P10_baseline": 0.6,
+      "P10_llm": 0.9,
+      "delta_P10": 0.30000000000000004,
+      "expanded_baseline": "deep learning",
+      "expanded_llm": "deep learning artificial intelligence neural networks machine learning",
+      "top5_titles_baseline": [
+        "Deep Learning in Industrial Internet of Things: Potentials, Challenges, and Emerging Applications",
+        "GitHub README: owainlewis/awesome-artificial-intelligence",
+        "GitHub README: steven2358/awesome-blockchain-ai",
+        "Edge Intelligence: Paving the Last Mile of Artificial Intelligence with Edge Computing",
+        "GitHub README: jivoi/awesome-ml-for-cybersecurity"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "Artificial intelligence",
+        "GitHub README: steven2358/awesome-blockchain-ai",
+        "GitHub README: jivoi/awesome-ml-for-cybersecurity",
+        "An Introductory Review of Spiking Neural Network and Artificial Neural Network: From Biological Intelligence to Artificial Intelligence",
+        "GitHub README: owainlewis/awesome-artificial-intelligence"
+      ],
+      "top5_relevant_llm": [
+        true,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "qid": "K5",
+      "category": "keyword",
+      "query": "deep learning",
+      "model": "embedding",
+      "model_name": "Embedding (LSI / SVD-300)",
+      "AP_baseline": 0.3609938230344568,
+      "AP_llm": 0.2970871328872406,
+      "delta_AP": -0.06390669014721623,
+      "P10_baseline": 0.6,
+      "P10_llm": 0.5,
+      "delta_P10": -0.09999999999999998,
+      "expanded_baseline": "deep learning",
+      "expanded_llm": "deep learning artificial intelligence neural networks machine learning",
+      "top5_titles_baseline": [
+        "Deep Learning in Industrial Internet of Things: Potentials, Challenges, and Emerging Applications",
+        "QAISim: A Toolkit for Modeling and Simulation of AI in Quantum Cloud Computing Environments",
+        "Multi-agent Reinforcement Learning-based In-place Scaling Engine for Edge-cloud Systems",
+        "GitHub README: amusi/awesome-ai-awesomeness",
+        "Edge Intelligence: Paving the Last Mile of Artificial Intelligence with Edge Computing"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        false,
+        false,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "An Introductory Review of Spiking Neural Network and Artificial Neural Network: From Biological Intelligence to Artificial Intelligence",
+        "Watershed of Artificial Intelligence: Human Intelligence, Machine Intelligence, and Biological Intelligence",
+        "From Statistical Relational to Neurosymbolic Artificial Intelligence: a Survey",
+        "Deep Learning in Industrial Internet of Things: Potentials, Challenges, and Emerging Applications",
+        "Edge Intelligence: Paving the Last Mile of Artificial Intelligence with Edge Computing"
+      ],
+      "top5_relevant_llm": [
+        true,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "qid": "N1",
+      "category": "natural_language",
+      "query": "How does explainable AI help users trust intelligent systems?",
+      "model": "vsm",
+      "model_name": "VSM (TF-IDF + Cosine)",
+      "AP_baseline": 0.34567368175406676,
+      "AP_llm": 0.35300335171422337,
+      "delta_AP": 0.007329669960156604,
+      "P10_baseline": 0.7,
+      "P10_llm": 0.6,
+      "delta_P10": -0.09999999999999998,
+      "expanded_baseline": "how does explainable ai help users trust intelligent systems?",
+      "expanded_llm": "how does explainable ai artificial intelligence help users trust intelligent systems? transparent machine learning explainability trustworthy ai systems decision making",
+      "top5_titles_baseline": [
+        "Study on the Helpfulness of Explainable Artificial Intelligence",
+        "Path To Gain Functional Transparency In Artificial Intelligence With Meaningful Explainability",
+        "A Review on Explainable Artificial Intelligence for Healthcare: Why, How, and When?",
+        "The Challenge of Imputation in Explainable Artificial Intelligence Models",
+        "Levels of explainable artificial intelligence for human-aligned conversational explanations"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "Path To Gain Functional Transparency In Artificial Intelligence With Meaningful Explainability",
+        "A Review on Explainable Artificial Intelligence for Healthcare: Why, How, and When?",
+        "Study on the Helpfulness of Explainable Artificial Intelligence",
+        "The Challenge of Imputation in Explainable Artificial Intelligence Models",
+        "Levels of explainable artificial intelligence for human-aligned conversational explanations"
+      ],
+      "top5_relevant_llm": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "qid": "N1",
+      "category": "natural_language",
+      "query": "How does explainable AI help users trust intelligent systems?",
+      "model": "bm25",
+      "model_name": "BM25 (Okapi)",
+      "AP_baseline": 0.46088469599095927,
+      "AP_llm": 0.5026727923610292,
+      "delta_AP": 0.04178809637006997,
+      "P10_baseline": 0.8,
+      "P10_llm": 1.0,
+      "delta_P10": 0.19999999999999996,
+      "expanded_baseline": "how does explainable ai help users trust intelligent systems?",
+      "expanded_llm": "how does explainable ai artificial intelligence help users trust intelligent systems? transparent machine learning explainability trustworthy ai systems decision making",
+      "top5_titles_baseline": [
+        "Study on the Helpfulness of Explainable Artificial Intelligence",
+        "AI and Data Privacy: Navigating the FTC's New Stance in 2024",
+        "Levels of explainable artificial intelligence for human-aligned conversational explanations",
+        "GitHub README: EthicalML/awesome-artificial-intelligence-regulation",
+        "Artificial intelligence"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "Study on the Helpfulness of Explainable Artificial Intelligence",
+        "Path To Gain Functional Transparency In Artificial Intelligence With Meaningful Explainability",
+        "AI and Data Privacy: Navigating the FTC's New Stance in 2024",
+        "GitHub README: EthicalML/awesome-artificial-intelligence-regulation",
+        "Levels of explainable artificial intelligence for human-aligned conversational explanations"
+      ],
+      "top5_relevant_llm": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "qid": "N1",
+      "category": "natural_language",
+      "query": "How does explainable AI help users trust intelligent systems?",
+      "model": "embedding",
+      "model_name": "Embedding (LSI / SVD-300)",
+      "AP_baseline": 0.34451031125722187,
+      "AP_llm": 0.3496345680379512,
+      "delta_AP": 0.005124256780729308,
+      "P10_baseline": 0.6,
+      "P10_llm": 0.6,
+      "delta_P10": 0.0,
+      "expanded_baseline": "how does explainable ai help users trust intelligent systems?",
+      "expanded_llm": "how does explainable ai artificial intelligence help users trust intelligent systems? transparent machine learning explainability trustworthy ai systems decision making",
+      "top5_titles_baseline": [
+        "Study on the Helpfulness of Explainable Artificial Intelligence",
+        "Levels of explainable artificial intelligence for human-aligned conversational explanations",
+        "A Review on Explainable Artificial Intelligence for Healthcare: Why, How, and When?",
+        "The Challenge of Imputation in Explainable Artificial Intelligence Models",
+        "Path To Gain Functional Transparency In Artificial Intelligence With Meaningful Explainability"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "Path To Gain Functional Transparency In Artificial Intelligence With Meaningful Explainability",
+        "Study on the Helpfulness of Explainable Artificial Intelligence",
+        "A Review on Explainable Artificial Intelligence for Healthcare: Why, How, and When?",
+        "Levels of explainable artificial intelligence for human-aligned conversational explanations",
+        "Watershed of Artificial Intelligence: Human Intelligence, Machine Intelligence, and Biological Intelligence"
+      ],
+      "top5_relevant_llm": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "qid": "N2",
+      "category": "natural_language",
+      "query": "What are the main challenges of cloud computing security?",
+      "model": "vsm",
+      "model_name": "VSM (TF-IDF + Cosine)",
+      "AP_baseline": 0.2709277175622407,
+      "AP_llm": 0.314190239302694,
+      "delta_AP": 0.04326252174045331,
+      "P10_baseline": 0.4,
+      "P10_llm": 0.5,
+      "delta_P10": 0.09999999999999998,
+      "expanded_baseline": "what are the main challenges of cloud computing security?",
+      "expanded_llm": "what are the main challenges of cloud computing security? cloud security threats data breaches",
+      "top5_titles_baseline": [
+        "Research Challenges for Enterprise Cloud Computing",
+        "Emerging Security Challenges of Cloud Virtual Infrastructure",
+        "Towards Confidential Computing: A Secure Cloud Architecture for Big Data Analytics and AI",
+        "Cybersecurity: Past, Present and Future",
+        "Ontological Approach toward Cybersecurity in Cloud Computing"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "top5_titles_llm": [
+        "Emerging Security Challenges of Cloud Virtual Infrastructure",
+        "Research Challenges for Enterprise Cloud Computing",
+        "Towards Confidential Computing: A Secure Cloud Architecture for Big Data Analytics and AI",
+        "A BLOG ON THE ADVANTAGES AND DISADVANTAGES OF CLOUD COMPUTING",
+        "Ontological Approach toward Cybersecurity in Cloud Computing"
+      ],
+      "top5_relevant_llm": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "qid": "N2",
+      "category": "natural_language",
+      "query": "What are the main challenges of cloud computing security?",
+      "model": "bm25",
+      "model_name": "BM25 (Okapi)",
+      "AP_baseline": 0.34417714331351695,
+      "AP_llm": 0.3258147790972561,
+      "delta_AP": -0.018362364216260862,
+      "P10_baseline": 0.7,
+      "P10_llm": 0.4,
+      "delta_P10": -0.29999999999999993,
+      "expanded_baseline": "what are the main challenges of cloud computing security?",
+      "expanded_llm": "what are the main challenges of cloud computing security? cloud security threats data breaches",
+      "top5_titles_baseline": [
+        "Cybersecurity: Past, Present and Future",
+        "SAMI: Service-Based Arbitrated Multi-Tier Infrastructure for Mobile Cloud Computing",
+        "The Effects of Relative Importance of User Constraints in Cloud of Things Resource Discovery: A Case Study",
+        "Emerging Security Challenges of Cloud Virtual Infrastructure",
+        "Cloud computing"
+      ],
+      "top5_relevant_baseline": [
+        false,
+        true,
+        false,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "Emerging Security Challenges of Cloud Virtual Infrastructure",
+        "Computer security",
+        "Cloud computing",
+        "A BLOG ON THE ADVANTAGES AND DISADVANTAGES OF CLOUD COMPUTING",
+        "Advanced Cybersecurity: How Attackers Break In and How to Stop Them"
+      ],
+      "top5_relevant_llm": [
+        true,
+        false,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "qid": "N2",
+      "category": "natural_language",
+      "query": "What are the main challenges of cloud computing security?",
+      "model": "embedding",
+      "model_name": "Embedding (LSI / SVD-300)",
+      "AP_baseline": 0.27351556924874026,
+      "AP_llm": 0.3093626709693379,
+      "delta_AP": 0.03584710172059763,
+      "P10_baseline": 0.4,
+      "P10_llm": 0.5,
+      "delta_P10": 0.09999999999999998,
+      "expanded_baseline": "what are the main challenges of cloud computing security?",
+      "expanded_llm": "what are the main challenges of cloud computing security? cloud security threats data breaches",
+      "top5_titles_baseline": [
+        "Research Challenges for Enterprise Cloud Computing",
+        "Emerging Security Challenges of Cloud Virtual Infrastructure",
+        "Towards Confidential Computing: A Secure Cloud Architecture for Big Data Analytics and AI",
+        "SLA-Oriented Resource Provisioning for Cloud Computing: Challenges, Architecture, and Solutions",
+        "Ontological Approach toward Cybersecurity in Cloud Computing"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "top5_titles_llm": [
+        "Emerging Security Challenges of Cloud Virtual Infrastructure",
+        "Towards Confidential Computing: A Secure Cloud Architecture for Big Data Analytics and AI",
+        "Research Challenges for Enterprise Cloud Computing",
+        "A BLOG ON THE ADVANTAGES AND DISADVANTAGES OF CLOUD COMPUTING",
+        "Ontological Approach toward Cybersecurity in Cloud Computing"
+      ],
+      "top5_relevant_llm": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "qid": "N3",
+      "category": "natural_language",
+      "query": "How is machine learning used in cybersecurity for malware detection?",
+      "model": "vsm",
+      "model_name": "VSM (TF-IDF + Cosine)",
+      "AP_baseline": 0.3042908054319096,
+      "AP_llm": 0.25894215139358423,
+      "delta_AP": -0.04534865403832539,
+      "P10_baseline": 0.5,
+      "P10_llm": 0.5,
+      "delta_P10": 0.0,
+      "expanded_baseline": "how is machine learning used in cybersecurity for malware detection?",
+      "expanded_llm": "how is machine learning used in cybersecurity for malware detection? artificial intelligence threat detection, machine learning antivirus",
+      "top5_titles_baseline": [
+        "Relation-aware based Siamese Denoising Autoencoder for Malware Few-shot Classification",
+        "Graph Mining for Cybersecurity: A Survey",
+        "Cybersecurity Dynamics",
+        "The Role of Machine Learning in Cybersecurity",
+        "We Detonated the Real LiteLLM Malware on EC2: Here\u2019s What Happened"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "top5_titles_llm": [
+        "Watershed of Artificial Intelligence: Human Intelligence, Machine Intelligence, and Biological Intelligence",
+        "Relation-aware based Siamese Denoising Autoencoder for Malware Few-shot Classification",
+        "Leveraging Sharing Communities to Achieve Federated Learning for Cybersecurity",
+        "Tests of Machine Intelligence",
+        "Graph Mining for Cybersecurity: A Survey"
+      ],
+      "top5_relevant_llm": [
+        false,
+        true,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "qid": "N3",
+      "category": "natural_language",
+      "query": "How is machine learning used in cybersecurity for malware detection?",
+      "model": "bm25",
+      "model_name": "BM25 (Okapi)",
+      "AP_baseline": 0.6103366014881131,
+      "AP_llm": 0.5940453786273798,
+      "delta_AP": -0.016291222860733257,
+      "P10_baseline": 0.8,
+      "P10_llm": 0.7,
+      "delta_P10": -0.10000000000000009,
+      "expanded_baseline": "how is machine learning used in cybersecurity for malware detection?",
+      "expanded_llm": "how is machine learning used in cybersecurity for malware detection? artificial intelligence threat detection, machine learning antivirus",
+      "top5_titles_baseline": [
+        "GitHub README: jivoi/awesome-ml-for-cybersecurity",
+        "Relation-aware based Siamese Denoising Autoencoder for Malware Few-shot Classification",
+        "Graph Mining for Cybersecurity: A Survey",
+        "GitHub README: shramos/Awesome-Cybersecurity-Datasets",
+        "Computer security"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "GitHub README: jivoi/awesome-ml-for-cybersecurity",
+        "Relation-aware based Siamese Denoising Autoencoder for Malware Few-shot Classification",
+        "Graph Mining for Cybersecurity: A Survey",
+        "Leveraging Sharing Communities to Achieve Federated Learning for Cybersecurity",
+        "Watershed of Artificial Intelligence: Human Intelligence, Machine Intelligence, and Biological Intelligence"
+      ],
+      "top5_relevant_llm": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "qid": "N3",
+      "category": "natural_language",
+      "query": "How is machine learning used in cybersecurity for malware detection?",
+      "model": "embedding",
+      "model_name": "Embedding (LSI / SVD-300)",
+      "AP_baseline": 0.3322094685793785,
+      "AP_llm": 0.30004100229825204,
+      "delta_AP": -0.03216846628112646,
+      "P10_baseline": 0.5,
+      "P10_llm": 0.6,
+      "delta_P10": 0.09999999999999998,
+      "expanded_baseline": "how is machine learning used in cybersecurity for malware detection?",
+      "expanded_llm": "how is machine learning used in cybersecurity for malware detection? artificial intelligence threat detection, machine learning antivirus",
+      "top5_titles_baseline": [
+        "Relation-aware based Siamese Denoising Autoencoder for Malware Few-shot Classification",
+        "Graph Mining for Cybersecurity: A Survey",
+        "The Role of Machine Learning in Cybersecurity",
+        "Cybersecurity Dynamics",
+        "Leveraging Sharing Communities to Achieve Federated Learning for Cybersecurity"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "top5_titles_llm": [
+        "Watershed of Artificial Intelligence: Human Intelligence, Machine Intelligence, and Biological Intelligence",
+        "Leveraging Sharing Communities to Achieve Federated Learning for Cybersecurity",
+        "Relation-aware based Siamese Denoising Autoencoder for Malware Few-shot Classification",
+        "Graph Mining for Cybersecurity: A Survey",
+        "Applications of Artificial Intelligence Techniques to Combating Cyber Crimes: A Review"
+      ],
+      "top5_relevant_llm": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "qid": "N4",
+      "category": "natural_language",
+      "query": "Why is continuous integration important for modern software teams?",
+      "model": "vsm",
+      "model_name": "VSM (TF-IDF + Cosine)",
+      "AP_baseline": 0.42016396296613734,
+      "AP_llm": 0.5352516234418558,
+      "delta_AP": 0.1150876604757185,
+      "P10_baseline": 0.6,
+      "P10_llm": 0.8,
+      "delta_P10": 0.20000000000000007,
+      "expanded_baseline": "why is continuous integration important for modern software teams?",
+      "expanded_llm": "why is continuous integration important for modern software teams? automated testing agile development continuous deployment",
+      "top5_titles_baseline": [
+        "DevOps A Historical Review and Future Works",
+        "On the Role of Software Architecture in DevOps Transformation: An Industrial Case Study",
+        "DevOps Automation Pipeline Deployment with IaC (Infrastructure as Code)",
+        "Devops And Agile Methods Integrated Software Configuration Management Experience",
+        "Embedded DevOps: A Survey on the Application of DevOps Practices in Embedded Software and Firmware Development"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        false,
+        true,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "Devops And Agile Methods Integrated Software Configuration Management Experience",
+        "DevOps A Historical Review and Future Works",
+        "DevOps Automation Pipeline Deployment with IaC (Infrastructure as Code)",
+        "The Integration of Agile Methodologies in DevOps Practices within the Information Technology Industry",
+        "Embedded DevOps: A Survey on the Application of DevOps Practices in Embedded Software and Firmware Development"
+      ],
+      "top5_relevant_llm": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "qid": "N4",
+      "category": "natural_language",
+      "query": "Why is continuous integration important for modern software teams?",
+      "model": "bm25",
+      "model_name": "BM25 (Okapi)",
+      "AP_baseline": 0.44480649813592527,
+      "AP_llm": 0.5914822870976116,
+      "delta_AP": 0.14667578896168637,
+      "P10_baseline": 0.7,
+      "P10_llm": 0.9,
+      "delta_P10": 0.20000000000000007,
+      "expanded_baseline": "why is continuous integration important for modern software teams?",
+      "expanded_llm": "why is continuous integration important for modern software teams? automated testing agile development continuous deployment",
+      "top5_titles_baseline": [
+        "DevOps",
+        "Simplifying Cloud Management to Reduce Operational Risks",
+        "GitHub README: AcalephStorage/awesome-devops",
+        "Top SaaS Development Companies Helping Businesses Build Scalable Software Solutions",
+        "GitHub README: wmariuss/awesome-devops"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        false,
+        true,
+        false,
+        true
+      ],
+      "top5_titles_llm": [
+        "DevOps",
+        "GitHub README: wmariuss/awesome-devops",
+        "GitHub README: AcalephStorage/awesome-devops",
+        "Embedded DevOps: A Survey on the Application of DevOps Practices in Embedded Software and Firmware Development",
+        "Devops And Agile Methods Integrated Software Configuration Management Experience"
+      ],
+      "top5_relevant_llm": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "qid": "N4",
+      "category": "natural_language",
+      "query": "Why is continuous integration important for modern software teams?",
+      "model": "embedding",
+      "model_name": "Embedding (LSI / SVD-300)",
+      "AP_baseline": 0.4635270773444241,
+      "AP_llm": 0.5749639798676546,
+      "delta_AP": 0.11143690252323046,
+      "P10_baseline": 0.6,
+      "P10_llm": 0.8,
+      "delta_P10": 0.20000000000000007,
+      "expanded_baseline": "why is continuous integration important for modern software teams?",
+      "expanded_llm": "why is continuous integration important for modern software teams? automated testing agile development continuous deployment",
+      "top5_titles_baseline": [
+        "DevOps A Historical Review and Future Works",
+        "On the Role of Software Architecture in DevOps Transformation: An Industrial Case Study",
+        "DevOps Automation Pipeline Deployment with IaC (Infrastructure as Code)",
+        "Devops And Agile Methods Integrated Software Configuration Management Experience",
+        "Embedded DevOps: A Survey on the Application of DevOps Practices in Embedded Software and Firmware Development"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        false,
+        true,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "Devops And Agile Methods Integrated Software Configuration Management Experience",
+        "DevOps A Historical Review and Future Works",
+        "The Integration of Agile Methodologies in DevOps Practices within the Information Technology Industry",
+        "DevOps Automation Pipeline Deployment with IaC (Infrastructure as Code)",
+        "DevOps"
+      ],
+      "top5_relevant_llm": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "qid": "N5",
+      "category": "natural_language",
+      "query": "Can blockchain technology improve supply chain management?",
+      "model": "vsm",
+      "model_name": "VSM (TF-IDF + Cosine)",
+      "AP_baseline": 0.3854248932677385,
+      "AP_llm": 0.42116779603190707,
+      "delta_AP": 0.03574290276416858,
+      "P10_baseline": 0.6,
+      "P10_llm": 0.6,
+      "delta_P10": 0.0,
+      "expanded_baseline": "can blockchain technology improve supply chain management?",
+      "expanded_llm": "can blockchain technology improve supply chain management? blockchain supply chain management logistics",
+      "top5_titles_baseline": [
+        "SmartOil: Blockchain and smart contract-based oil supply chain management",
+        "Anatomy of a Supply Chain Attack: How LiteLLM Was Weaponized in 6 Hours",
+        "Protecting the Decentralized Future: An Exploration of Common Blockchain Attacks and their Countermeasures",
+        "Harnessing the Potential of Blockchain in DevOps: A Framework for Distributed Integration and Development",
+        "A Survey of Blockchain Applications in Different Domains"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "top5_titles_llm": [
+        "SmartOil: Blockchain and smart contract-based oil supply chain management",
+        "Anatomy of a Supply Chain Attack: How LiteLLM Was Weaponized in 6 Hours",
+        "Protecting the Decentralized Future: An Exploration of Common Blockchain Attacks and their Countermeasures",
+        "Blockchain Epidemic Consensus for Large-Scale Networks",
+        "A Survey of Blockchain Applications in Different Domains"
+      ],
+      "top5_relevant_llm": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "qid": "N5",
+      "category": "natural_language",
+      "query": "Can blockchain technology improve supply chain management?",
+      "model": "bm25",
+      "model_name": "BM25 (Okapi)",
+      "AP_baseline": 0.7539347869832776,
+      "AP_llm": 0.8002639547772298,
+      "delta_AP": 0.04632916779395213,
+      "P10_baseline": 1.0,
+      "P10_llm": 1.0,
+      "delta_P10": 0.0,
+      "expanded_baseline": "can blockchain technology improve supply chain management?",
+      "expanded_llm": "can blockchain technology improve supply chain management? blockchain supply chain management logistics",
+      "top5_titles_baseline": [
+        "SmartOil: Blockchain and smart contract-based oil supply chain management",
+        "Blockchain",
+        "Protecting the Decentralized Future: An Exploration of Common Blockchain Attacks and their Countermeasures",
+        "Blockchain Epidemic Consensus for Large-Scale Networks",
+        "Fully Decentralised Consensus for Extreme-scale Blockchain"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "SmartOil: Blockchain and smart contract-based oil supply chain management",
+        "Protecting the Decentralized Future: An Exploration of Common Blockchain Attacks and their Countermeasures",
+        "Blockchain",
+        "Blockchain Epidemic Consensus for Large-Scale Networks",
+        "Fully Decentralised Consensus for Extreme-scale Blockchain"
+      ],
+      "top5_relevant_llm": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "qid": "N5",
+      "category": "natural_language",
+      "query": "Can blockchain technology improve supply chain management?",
+      "model": "embedding",
+      "model_name": "Embedding (LSI / SVD-300)",
+      "AP_baseline": 0.4061156976523561,
+      "AP_llm": 0.45542690883101117,
+      "delta_AP": 0.04931121117865506,
+      "P10_baseline": 0.6,
+      "P10_llm": 0.6,
+      "delta_P10": 0.0,
+      "expanded_baseline": "can blockchain technology improve supply chain management?",
+      "expanded_llm": "can blockchain technology improve supply chain management? blockchain supply chain management logistics",
+      "top5_titles_baseline": [
+        "SmartOil: Blockchain and smart contract-based oil supply chain management",
+        "Anatomy of a Supply Chain Attack: How LiteLLM Was Weaponized in 6 Hours",
+        "Protecting the Decentralized Future: An Exploration of Common Blockchain Attacks and their Countermeasures",
+        "Harnessing the Potential of Blockchain in DevOps: A Framework for Distributed Integration and Development",
+        "A Survey of Blockchain Applications in Different Domains"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "top5_titles_llm": [
+        "SmartOil: Blockchain and smart contract-based oil supply chain management",
+        "Anatomy of a Supply Chain Attack: How LiteLLM Was Weaponized in 6 Hours",
+        "Protecting the Decentralized Future: An Exploration of Common Blockchain Attacks and their Countermeasures",
+        "A Survey of Blockchain Applications in Different Domains",
+        "Fully Decentralised Consensus for Extreme-scale Blockchain"
+      ],
+      "top5_relevant_llm": [
+        true,
+        true,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "qid": "A1",
+      "category": "ambiguous",
+      "query": "cloud security",
+      "model": "vsm",
+      "model_name": "VSM (TF-IDF + Cosine)",
+      "AP_baseline": 0.3411071940981564,
+      "AP_llm": 0.2617379402269617,
+      "delta_AP": -0.0793692538711947,
+      "P10_baseline": 0.5,
+      "P10_llm": 0.3,
+      "delta_P10": -0.2,
+      "expanded_baseline": "cloud security",
+      "expanded_llm": "cloud security cloud security\ncybersecurity as a service\nvirtual private cloud security",
+      "top5_titles_baseline": [
+        "Towards Confidential Computing: A Secure Cloud Architecture for Big Data Analytics and AI",
+        "Emerging Security Challenges of Cloud Virtual Infrastructure",
+        "Research Challenges for Enterprise Cloud Computing",
+        "Cybersecurity in the AWS Cloud",
+        "Ontological Approach toward Cybersecurity in Cloud Computing"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "top5_titles_llm": [
+        "Emerging Security Challenges of Cloud Virtual Infrastructure",
+        "Cybersecurity in the AWS Cloud",
+        "Ontological Approach toward Cybersecurity in Cloud Computing",
+        "Towards Confidential Computing: A Secure Cloud Architecture for Big Data Analytics and AI",
+        "Performance Measurement of Cloud Computing Services"
+      ],
+      "top5_relevant_llm": [
+        true,
+        false,
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "qid": "A1",
+      "category": "ambiguous",
+      "query": "cloud security",
+      "model": "bm25",
+      "model_name": "BM25 (Okapi)",
+      "AP_baseline": 0.655841388654469,
+      "AP_llm": 0.4179384553443078,
+      "delta_AP": -0.23790293331016116,
+      "P10_baseline": 0.9,
+      "P10_llm": 0.5,
+      "delta_P10": -0.4,
+      "expanded_baseline": "cloud security",
+      "expanded_llm": "cloud security cloud security\ncybersecurity as a service\nvirtual private cloud security",
+      "top5_titles_baseline": [
+        "Emerging Security Challenges of Cloud Virtual Infrastructure",
+        "Towards Confidential Computing: A Secure Cloud Architecture for Big Data Analytics and AI",
+        "Simplifying Cloud Management to Reduce Operational Risks",
+        "GitHub README: devtoolsd/awesome-cloud",
+        "Cloud computing"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "Cloud computing",
+        "Emerging Security Challenges of Cloud Virtual Infrastructure",
+        "GitHub README: wmariuss/awesome-devops",
+        "GitHub README: fabacab/awesome-cybersecurity-blueteam",
+        "Ontological Approach toward Cybersecurity in Cloud Computing"
+      ],
+      "top5_relevant_llm": [
+        true,
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "qid": "A1",
+      "category": "ambiguous",
+      "query": "cloud security",
+      "model": "embedding",
+      "model_name": "Embedding (LSI / SVD-300)",
+      "AP_baseline": 0.3370561082335274,
+      "AP_llm": 0.25706347812336017,
+      "delta_AP": -0.07999263011016722,
+      "P10_baseline": 0.5,
+      "P10_llm": 0.4,
+      "delta_P10": -0.09999999999999998,
+      "expanded_baseline": "cloud security",
+      "expanded_llm": "cloud security cloud security\ncybersecurity as a service\nvirtual private cloud security",
+      "top5_titles_baseline": [
+        "Towards Confidential Computing: A Secure Cloud Architecture for Big Data Analytics and AI",
+        "Emerging Security Challenges of Cloud Virtual Infrastructure",
+        "Research Challenges for Enterprise Cloud Computing",
+        "Ontological Approach toward Cybersecurity in Cloud Computing",
+        "Cybersecurity in the AWS Cloud"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "top5_titles_llm": [
+        "Emerging Security Challenges of Cloud Virtual Infrastructure",
+        "Cybersecurity in the AWS Cloud",
+        "Ontological Approach toward Cybersecurity in Cloud Computing",
+        "Cybersecurity as a Service",
+        "Towards Confidential Computing: A Secure Cloud Architecture for Big Data Analytics and AI"
+      ],
+      "top5_relevant_llm": [
+        true,
+        false,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "qid": "A2",
+      "category": "ambiguous",
+      "query": "python",
+      "model": "vsm",
+      "model_name": "VSM (TF-IDF + Cosine)",
+      "AP_baseline": 0.971472772460974,
+      "AP_llm": 0.33934142932156625,
+      "delta_AP": -0.6321313431394078,
+      "P10_baseline": 1.0,
+      "P10_llm": 0.3,
+      "delta_P10": -0.7,
+      "expanded_baseline": "python",
+      "expanded_llm": "python interpretable scripting language\ndynamic general purpose programming language\nhigh-level scripting language",
+      "top5_titles_baseline": [
+        "Nmag micromagnetic simulation tool - software engineering lessons learned",
+        "Piquasso: A Photonic Quantum Computer Simulation Software Platform",
+        "GitHub README: bramathon/awesome-quantum-computing",
+        "Your package was compromised. How do you prove which version you actually shipped?",
+        "BlockSim: An Extensible Simulation Tool for Blockchain Systems"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "Engineering Tagging Languages for DSLs",
+        "How We Built a Conversational Layer to Control Cloud Android Devices",
+        "A Language for Modelling False Data Injection Attacks in Internet of Things",
+        "Cybersecurity Dynamics",
+        "Piquasso: A Photonic Quantum Computer Simulation Software Platform"
+      ],
+      "top5_relevant_llm": [
+        false,
+        false,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "qid": "A2",
+      "category": "ambiguous",
+      "query": "python",
+      "model": "bm25",
+      "model_name": "BM25 (Okapi)",
+      "AP_baseline": 0.971472772460974,
+      "AP_llm": 0.5513017263947664,
+      "delta_AP": -0.4201710460662076,
+      "P10_baseline": 1.0,
+      "P10_llm": 0.9,
+      "delta_P10": -0.09999999999999998,
+      "expanded_baseline": "python",
+      "expanded_llm": "python interpretable scripting language\ndynamic general purpose programming language\nhigh-level scripting language",
+      "top5_titles_baseline": [
+        "GitHub README: bramathon/awesome-quantum-computing",
+        "GitHub README: neomatrix369/awesome-ai-ml-dl",
+        "Nmag micromagnetic simulation tool - software engineering lessons learned",
+        "I Used a Real Quantum Computer to Generate Art - And the Randomness Is Nothing Like What Algorithms Produce",
+        "Your package was compromised. How do you prove which version you actually shipped?"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "How We Built a Conversational Layer to Control Cloud Android Devices",
+        "Human-Aligned Decision Transformers for heritage language revitalization programs with embodied agent feedback loops",
+        "SNC: A Cloud Service Platform for Symbolic-Numeric Computation using Just-In-Time Compilation",
+        "Probabilistic Graph Neural Inference for heritage language revitalization programs across multilingual stakeholder groups",
+        "GitHub README: HQarroum/awesome-iot"
+      ],
+      "top5_relevant_llm": [
+        false,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "qid": "A2",
+      "category": "ambiguous",
+      "query": "python",
+      "model": "embedding",
+      "model_name": "Embedding (LSI / SVD-300)",
+      "AP_baseline": 0.9692084012599997,
+      "AP_llm": 0.39108222142366644,
+      "delta_AP": -0.5781261798363333,
+      "P10_baseline": 1.0,
+      "P10_llm": 0.4,
+      "delta_P10": -0.6,
+      "expanded_baseline": "python",
+      "expanded_llm": "python interpretable scripting language\ndynamic general purpose programming language\nhigh-level scripting language",
+      "top5_titles_baseline": [
+        "Nmag micromagnetic simulation tool - software engineering lessons learned",
+        "GitHub README: bramathon/awesome-quantum-computing",
+        "Piquasso: A Photonic Quantum Computer Simulation Software Platform",
+        "Probabilistic Graph Neural Inference for heritage language revitalization programs across multilingual stakeholder groups",
+        "Physics-Augmented Diffusion Modeling for heritage language revitalization programs with zero-trust governance guarantees"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "Engineering Tagging Languages for DSLs",
+        "Language as a Tool of Control in \"Brave New World\"",
+        "Nmag micromagnetic simulation tool - software engineering lessons learned",
+        "Piquasso: A Photonic Quantum Computer Simulation Software Platform",
+        "A Language for Modelling False Data Injection Attacks in Internet of Things"
+      ],
+      "top5_relevant_llm": [
+        false,
+        false,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "qid": "A3",
+      "category": "ambiguous",
+      "query": "mining",
+      "model": "vsm",
+      "model_name": "VSM (TF-IDF + Cosine)",
+      "AP_baseline": 0.7641764598904007,
+      "AP_llm": 0.43555588331068806,
+      "delta_AP": -0.32862057657971266,
+      "P10_baseline": 0.9,
+      "P10_llm": 0.5,
+      "delta_P10": -0.4,
+      "expanded_baseline": "mining",
+      "expanded_llm": "mining excavation digging extraction",
+      "top5_titles_baseline": [
+        "Graph Mining for Cybersecurity: A Survey",
+        "Oceanic Games: Centralization Risks and Incentives in Blockchain Mining",
+        "OAK4XAI: Model towards Out-Of-Box eXplainable Artificial Intelligence for Digital Agriculture",
+        "Process-Driven Visual Analysis of Cybersecurity Capture the Flag Exercises",
+        "Blockchain in Space Industry: Challenges and Solutions"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "Graph Mining for Cybersecurity: A Survey",
+        "Oceanic Games: Centralization Risks and Incentives in Blockchain Mining",
+        "Quantum computing and information extraction for a dynamical quantum system",
+        "Label-dependent Feature Extraction in Social Networks for Node Classification",
+        "Human-in-the-loop Artificial Intelligence"
+      ],
+      "top5_relevant_llm": [
+        true,
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "qid": "A3",
+      "category": "ambiguous",
+      "query": "mining",
+      "model": "bm25",
+      "model_name": "BM25 (Okapi)",
+      "AP_baseline": 0.7438043716611693,
+      "AP_llm": 0.47380286129677696,
+      "delta_AP": -0.27000151036439235,
+      "P10_baseline": 0.9,
+      "P10_llm": 0.6,
+      "delta_P10": -0.30000000000000004,
+      "expanded_baseline": "mining",
+      "expanded_llm": "mining excavation digging extraction",
+      "top5_titles_baseline": [
+        "Oceanic Games: Centralization Risks and Incentives in Blockchain Mining",
+        "Graph Mining for Cybersecurity: A Survey",
+        "OAK4XAI: Model towards Out-Of-Box eXplainable Artificial Intelligence for Digital Agriculture",
+        "Send SMS Messages From Your IoT Projects Using Wia & Twilio",
+        "GitHub README: jivoi/awesome-ml-for-cybersecurity"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "top5_titles_llm": [
+        "Human-in-the-loop Artificial Intelligence",
+        "Self-Supervised Temporal Pattern Mining for satellite anomaly response operations for extreme data sparsity scenarios",
+        "Oceanic Games: Centralization Risks and Incentives in Blockchain Mining",
+        "Graph Mining for Cybersecurity: A Survey",
+        "OAK4XAI: Model towards Out-Of-Box eXplainable Artificial Intelligence for Digital Agriculture"
+      ],
+      "top5_relevant_llm": [
+        false,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "qid": "A3",
+      "category": "ambiguous",
+      "query": "mining",
+      "model": "embedding",
+      "model_name": "Embedding (LSI / SVD-300)",
+      "AP_baseline": 0.6599510215874995,
+      "AP_llm": 0.38607161862919653,
+      "delta_AP": -0.273879402958303,
+      "P10_baseline": 0.9,
+      "P10_llm": 0.4,
+      "delta_P10": -0.5,
+      "expanded_baseline": "mining",
+      "expanded_llm": "mining excavation digging extraction",
+      "top5_titles_baseline": [
+        "Oceanic Games: Centralization Risks and Incentives in Blockchain Mining",
+        "Graph Mining for Cybersecurity: A Survey",
+        "OAK4XAI: Model towards Out-Of-Box eXplainable Artificial Intelligence for Digital Agriculture",
+        "Process-Driven Visual Analysis of Cybersecurity Capture the Flag Exercises",
+        "Send SMS Messages From Your IoT Projects Using Wia & Twilio"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "top5_titles_llm": [
+        "Oceanic Games: Centralization Risks and Incentives in Blockchain Mining",
+        "Label-dependent Feature Extraction in Social Networks for Node Classification",
+        "Human-in-the-loop Artificial Intelligence",
+        "Graph Mining for Cybersecurity: A Survey",
+        "Quantum computing and information extraction for a dynamical quantum system"
+      ],
+      "top5_relevant_llm": [
+        true,
+        false,
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "qid": "A4",
+      "category": "ambiguous",
+      "query": "agent",
+      "model": "vsm",
+      "model_name": "VSM (TF-IDF + Cosine)",
+      "AP_baseline": 0.5051547869105151,
+      "AP_llm": 0.31376003920725926,
+      "delta_AP": -0.19139474770325582,
+      "P10_baseline": 0.8,
+      "P10_llm": 0.5,
+      "delta_P10": -0.30000000000000004,
+      "expanded_baseline": "agent",
+      "expanded_llm": "agent representative, intermediary, mediator",
+      "top5_titles_baseline": [
+        "Artificial Decision Making Under Uncertainty in Intelligent Buildings",
+        "Sense-Deliberate-Act Cognitive Agents for Sense-Compute-Control Applications in the Internet of Things &amp; Services",
+        "SoK: Security and Privacy of AI Agents for Blockchain",
+        "DevOps-Gym: Benchmarking AI Agents in Software DevOps Cycle",
+        "Creative Problem Solving in Artificially Intelligent Agents: A Survey and Framework"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "top5_titles_llm": [
+        "A trustless society? A political look at the blockchain vision",
+        "Generative Simulation Benchmarking for sustainable aquaculture monitoring systems with ethical auditability baked in",
+        "Artificial Decision Making Under Uncertainty in Intelligent Buildings",
+        "Turning disruptive power of Blockchain in the insurance market into innovative opportunities",
+        "Sense-Deliberate-Act Cognitive Agents for Sense-Compute-Control Applications in the Internet of Things &amp; Services"
+      ],
+      "top5_relevant_llm": [
+        false,
+        false,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "qid": "A4",
+      "category": "ambiguous",
+      "query": "agent",
+      "model": "bm25",
+      "model_name": "BM25 (Okapi)",
+      "AP_baseline": 0.45871558642883165,
+      "AP_llm": 0.2967938796530159,
+      "delta_AP": -0.16192170677581574,
+      "P10_baseline": 0.7,
+      "P10_llm": 0.3,
+      "delta_P10": -0.39999999999999997,
+      "expanded_baseline": "agent",
+      "expanded_llm": "agent representative, intermediary, mediator",
+      "top5_titles_baseline": [
+        "Sense-Deliberate-Act Cognitive Agents for Sense-Compute-Control Applications in the Internet of Things &amp; Services",
+        "DevOps-Gym: Benchmarking AI Agents in Software DevOps Cycle",
+        "Artificial Decision Making Under Uncertainty in Intelligent Buildings",
+        "Awesome LLM Apps: Agents & RAG Showcase",
+        "SoK: Security and Privacy of AI Agents for Blockchain"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        false,
+        true,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "Generative Simulation Benchmarking for sustainable aquaculture monitoring systems with ethical auditability baked in",
+        "A trustless society? A political look at the blockchain vision",
+        "Turning disruptive power of Blockchain in the insurance market into innovative opportunities",
+        "The Cost of Executing Business Processes on Next-Generation Blockchains: The Case of Algorand",
+        "Why Multi-Factor Authentication Won't Stop Social Engineering Attacks"
+      ],
+      "top5_relevant_llm": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "qid": "A4",
+      "category": "ambiguous",
+      "query": "agent",
+      "model": "embedding",
+      "model_name": "Embedding (LSI / SVD-300)",
+      "AP_baseline": 0.48218611609172146,
+      "AP_llm": 0.3474875559135105,
+      "delta_AP": -0.13469856017821097,
+      "P10_baseline": 0.8,
+      "P10_llm": 0.7,
+      "delta_P10": -0.10000000000000009,
+      "expanded_baseline": "agent",
+      "expanded_llm": "agent representative, intermediary, mediator",
+      "top5_titles_baseline": [
+        "Sense-Deliberate-Act Cognitive Agents for Sense-Compute-Control Applications in the Internet of Things &amp; Services",
+        "Artificial Decision Making Under Uncertainty in Intelligent Buildings",
+        "DevOps-Gym: Benchmarking AI Agents in Software DevOps Cycle",
+        "Death and Suicide in Universal Artificial Intelligence",
+        "Awesome LLM Apps: Agents & RAG Showcase"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "A trustless society? A political look at the blockchain vision",
+        "DevOps-Gym: Benchmarking AI Agents in Software DevOps Cycle",
+        "Sense-Deliberate-Act Cognitive Agents for Sense-Compute-Control Applications in the Internet of Things &amp; Services",
+        "Artificial Decision Making Under Uncertainty in Intelligent Buildings",
+        "SoK: Security and Privacy of AI Agents for Blockchain"
+      ],
+      "top5_relevant_llm": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "qid": "A5",
+      "category": "ambiguous",
+      "query": "network",
+      "model": "vsm",
+      "model_name": "VSM (TF-IDF + Cosine)",
+      "AP_baseline": 0.4255466517172828,
+      "AP_llm": 0.28237835792346533,
+      "delta_AP": -0.14316829379381746,
+      "P10_baseline": 0.4,
+      "P10_llm": 0.4,
+      "delta_P10": 0.0,
+      "expanded_baseline": "network",
+      "expanded_llm": "network computer system, connection, infrastructure",
+      "top5_titles_baseline": [
+        "Quantifying Social Network Dynamics",
+        "Optimizing Distributed Networking with Big Data Scheduling and Cloud Computing",
+        "Label-dependent Feature Extraction in Social Networks for Node Classification",
+        "An Introductory Review of Spiking Neural Network and Artificial Neural Network: From Biological Intelligence to Artificial Intelligence",
+        "Towards Trusted Social Networks with Blockchain Technology"
+      ],
+      "top5_relevant_baseline": [
+        false,
+        true,
+        false,
+        false,
+        false
+      ],
+      "top5_titles_llm": [
+        "Emerging Security Challenges of Cloud Virtual Infrastructure",
+        "Optimizing Distributed Networking with Big Data Scheduling and Cloud Computing",
+        "Privacy Preservation Technologies in Internet of Things",
+        "Dynamic Connectivity Game for Adversarial Internet of Battlefield Things Systems",
+        "ChainSplitter: Towards Blockchain-based Industrial IoT Architecture for Supporting Hierarchical Storage"
+      ],
+      "top5_relevant_llm": [
+        false,
+        true,
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "qid": "A5",
+      "category": "ambiguous",
+      "query": "network",
+      "model": "bm25",
+      "model_name": "BM25 (Okapi)",
+      "AP_baseline": 0.4211690828526553,
+      "AP_llm": 0.42293015310751625,
+      "delta_AP": 0.0017610702548609414,
+      "P10_baseline": 0.4,
+      "P10_llm": 0.6,
+      "delta_P10": 0.19999999999999996,
+      "expanded_baseline": "network",
+      "expanded_llm": "network computer system, connection, infrastructure",
+      "top5_titles_baseline": [
+        "Multi-layered Social Networks",
+        "AWS VPC Networking for Kubernetes",
+        "Optimizing Distributed Networking with Big Data Scheduling and Cloud Computing",
+        "An Introductory Review of Spiking Neural Network and Artificial Neural Network: From Biological Intelligence to Artificial Intelligence",
+        "PiChu: Accelerating Block Broadcasting in Blockchain Networks with Pipelining and Chunking"
+      ],
+      "top5_relevant_baseline": [
+        false,
+        true,
+        true,
+        false,
+        false
+      ],
+      "top5_titles_llm": [
+        "Saving $300/Month While Fixing WebRTC Drops: How Istio's Consistent Hashing Beat Redis",
+        "A introduction to the Internet of things: IOT",
+        "ChainSplitter: Towards Blockchain-based Industrial IoT Architecture for Supporting Hierarchical Storage",
+        "Internet of things",
+        "Cloud computing"
+      ],
+      "top5_relevant_llm": [
+        true,
+        true,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "qid": "A5",
+      "category": "ambiguous",
+      "query": "network",
+      "model": "embedding",
+      "model_name": "Embedding (LSI / SVD-300)",
+      "AP_baseline": 0.4107681746194014,
+      "AP_llm": 0.29382806925571353,
+      "delta_AP": -0.11694010536368787,
+      "P10_baseline": 0.3,
+      "P10_llm": 0.4,
+      "delta_P10": 0.10000000000000003,
+      "expanded_baseline": "network",
+      "expanded_llm": "network computer system, connection, infrastructure",
+      "top5_titles_baseline": [
+        "Quantifying Social Network Dynamics",
+        "Label-dependent Feature Extraction in Social Networks for Node Classification",
+        "Multi-layered Social Networks",
+        "Optimizing Distributed Networking with Big Data Scheduling and Cloud Computing",
+        "An Introductory Review of Spiking Neural Network and Artificial Neural Network: From Biological Intelligence to Artificial Intelligence"
+      ],
+      "top5_relevant_baseline": [
+        false,
+        false,
+        false,
+        true,
+        false
+      ],
+      "top5_titles_llm": [
+        "Emerging Security Challenges of Cloud Virtual Infrastructure",
+        "(MC2)2: A Generic Decision-Making Framework and its Application to Cloud Computing",
+        "Optimizing Distributed Networking with Big Data Scheduling and Cloud Computing",
+        "Dynamic Connectivity Game for Adversarial Internet of Battlefield Things Systems",
+        "ChainSplitter: Towards Blockchain-based Industrial IoT Architecture for Supporting Hierarchical Storage"
+      ],
+      "top5_relevant_llm": [
+        false,
+        false,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "qid": "T1",
+      "category": "noisy",
+      "query": "machne lerning algoritms",
+      "model": "vsm",
+      "model_name": "VSM (TF-IDF + Cosine)",
+      "AP_baseline": 0.5242895366688898,
+      "AP_llm": 0.4530382190292285,
+      "delta_AP": -0.0712513176396613,
+      "P10_baseline": 0.7,
+      "P10_llm": 0.6,
+      "delta_P10": -0.09999999999999998,
+      "expanded_baseline": "machine learning algorithms",
+      "expanded_llm": "machine learning algorithms machine learning algorithms artificial intelligence deep learning",
+      "top5_titles_baseline": [
+        "Enterprise AI Canvas -- Integrating Artificial Intelligence into Business",
+        "Application of Selective Algorithm for Effective Resource Provisioning in Cloud Computing Environment",
+        "Securing the Internet of Things in the Age of Machine Learning and Software-defined Networking",
+        "Introducing Federated Learning into Internet of Things ecosystems -- preliminary considerations",
+        "Tests of Machine Intelligence"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        false,
+        true,
+        true,
+        false
+      ],
+      "top5_titles_llm": [
+        "Tests of Machine Intelligence",
+        "Watershed of Artificial Intelligence: Human Intelligence, Machine Intelligence, and Biological Intelligence",
+        "Enterprise AI Canvas -- Integrating Artificial Intelligence into Business",
+        "A Definition of Artificial Intelligence",
+        "QAISim: A Toolkit for Modeling and Simulation of AI in Quantum Cloud Computing Environments"
+      ],
+      "top5_relevant_llm": [
+        false,
+        false,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "qid": "T1",
+      "category": "noisy",
+      "query": "machne lerning algoritms",
+      "model": "bm25",
+      "model_name": "BM25 (Okapi)",
+      "AP_baseline": 0.7302966178899835,
+      "AP_llm": 0.7790719036744448,
+      "delta_AP": 0.04877528578446133,
+      "P10_baseline": 1.0,
+      "P10_llm": 1.0,
+      "delta_P10": 0.0,
+      "expanded_baseline": "machine learning algorithms",
+      "expanded_llm": "machine learning algorithms machine learning algorithms artificial intelligence deep learning",
+      "top5_titles_baseline": [
+        "How Machine Learning, 5G and Data Science Will be Critical to the Future of the Internet of Things",
+        "GitHub README: steven2358/awesome-blockchain-ai",
+        "Semisupervised Anomaly Detection using Support Vector Regression with Quantum Kernel",
+        "GitHub README: desireevl/awesome-quantum-computing",
+        "Enterprise AI Canvas -- Integrating Artificial Intelligence into Business"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "GitHub README: steven2358/awesome-blockchain-ai",
+        "Artificial intelligence",
+        "QAISim: A Toolkit for Modeling and Simulation of AI in Quantum Cloud Computing Environments",
+        "Enterprise AI Canvas -- Integrating Artificial Intelligence into Business",
+        "GitHub README: EthicalML/awesome-artificial-intelligence-regulation"
+      ],
+      "top5_relevant_llm": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "qid": "T1",
+      "category": "noisy",
+      "query": "machne lerning algoritms",
+      "model": "embedding",
+      "model_name": "Embedding (LSI / SVD-300)",
+      "AP_baseline": 0.5510895775009443,
+      "AP_llm": 0.468048777258953,
+      "delta_AP": -0.08304080024199134,
+      "P10_baseline": 0.7,
+      "P10_llm": 0.4,
+      "delta_P10": -0.29999999999999993,
+      "expanded_baseline": "machine learning algorithms",
+      "expanded_llm": "machine learning algorithms machine learning algorithms artificial intelligence deep learning",
+      "top5_titles_baseline": [
+        "QAISim: A Toolkit for Modeling and Simulation of AI in Quantum Cloud Computing Environments",
+        "Application of Selective Algorithm for Effective Resource Provisioning in Cloud Computing Environment",
+        "Semisupervised Anomaly Detection using Support Vector Regression with Quantum Kernel",
+        "The Role of Machine Learning in Cybersecurity",
+        "Securing the Internet of Things in the Age of Machine Learning and Software-defined Networking"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        false,
+        true,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "Watershed of Artificial Intelligence: Human Intelligence, Machine Intelligence, and Biological Intelligence",
+        "Tests of Machine Intelligence",
+        "Enterprise AI Canvas -- Integrating Artificial Intelligence into Business",
+        "A Definition of Artificial Intelligence",
+        "QAISim: A Toolkit for Modeling and Simulation of AI in Quantum Cloud Computing Environments"
+      ],
+      "top5_relevant_llm": [
+        false,
+        false,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "qid": "T2",
+      "category": "noisy",
+      "query": "quntum cmputing",
+      "model": "vsm",
+      "model_name": "VSM (TF-IDF + Cosine)",
+      "AP_baseline": 0.8597522687366483,
+      "AP_llm": 0.8707047294966529,
+      "delta_AP": 0.010952460760004556,
+      "P10_baseline": 0.9,
+      "P10_llm": 0.9,
+      "delta_P10": 0.0,
+      "expanded_baseline": "quantum computing",
+      "expanded_llm": "quantum computing quantum information",
+      "top5_titles_baseline": [
+        "Why now is the right time to study quantum computing",
+        "Universality in Quantum Computation",
+        "Superconducting Quantum Computing without Switches",
+        "Quantum Computing in the NISQ era and beyond",
+        "Efficiency of open quantum walk implementation of dissipative quantum computing algorithms"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "Why now is the right time to study quantum computing",
+        "Universality in Quantum Computation",
+        "Quantum computing and information extraction for a dynamical quantum system",
+        "Superconducting Quantum Computing without Switches",
+        "Quantum Computing in the NISQ era and beyond"
+      ],
+      "top5_relevant_llm": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "qid": "T2",
+      "category": "noisy",
+      "query": "quntum cmputing",
+      "model": "bm25",
+      "model_name": "BM25 (Okapi)",
+      "AP_baseline": 0.9296471905180775,
+      "AP_llm": 0.9412654896908557,
+      "delta_AP": 0.011618299172778124,
+      "P10_baseline": 1.0,
+      "P10_llm": 1.0,
+      "delta_P10": 0.0,
+      "expanded_baseline": "quantum computing",
+      "expanded_llm": "quantum computing quantum information",
+      "top5_titles_baseline": [
+        "GitHub README: desireevl/awesome-quantum-computing",
+        "Quantum computing",
+        "Quantum Computing: Vision and Challenges",
+        "Quantum Discord and Quantum Computing - An Appraisal",
+        "Quantum Computing in the NISQ era and beyond"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "Quantum computing and information extraction for a dynamical quantum system",
+        "GitHub README: desireevl/awesome-quantum-computing",
+        "GitHub README: kfrankc/awesome-quantum-computing",
+        "Why now is the right time to study quantum computing",
+        "Entangling Disciplines: Causality, Entropy and Time-Travel Paradoxes on a Quantum Computer"
+      ],
+      "top5_relevant_llm": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "qid": "T2",
+      "category": "noisy",
+      "query": "quntum cmputing",
+      "model": "embedding",
+      "model_name": "Embedding (LSI / SVD-300)",
+      "AP_baseline": 0.8791148951690848,
+      "AP_llm": 0.8971469567439684,
+      "delta_AP": 0.018032061574883573,
+      "P10_baseline": 1.0,
+      "P10_llm": 1.0,
+      "delta_P10": 0.0,
+      "expanded_baseline": "quantum computing",
+      "expanded_llm": "quantum computing quantum information",
+      "top5_titles_baseline": [
+        "Why now is the right time to study quantum computing",
+        "Universality in Quantum Computation",
+        "Quantum Discord and Quantum Computing - An Appraisal",
+        "Superconducting Quantum Computing without Switches",
+        "A Universal Two--Bit Gate for Quantum Computation"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "Why now is the right time to study quantum computing",
+        "Universality in Quantum Computation",
+        "Quantum computing and information extraction for a dynamical quantum system",
+        "Quantum Discord and Quantum Computing - An Appraisal",
+        "Superconducting Quantum Computing without Switches"
+      ],
+      "top5_relevant_llm": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "qid": "T3",
+      "category": "noisy",
+      "query": "block chian smrt contractz",
+      "model": "vsm",
+      "model_name": "VSM (TF-IDF + Cosine)",
+      "AP_baseline": 0.5376348116756527,
+      "AP_llm": 0.7310498157832637,
+      "delta_AP": 0.19341500410761092,
+      "P10_baseline": 0.4,
+      "P10_llm": 0.9,
+      "delta_P10": 0.5,
+      "expanded_baseline": "block chian sort contract",
+      "expanded_llm": "block chian sort contract smart contract blockchain smart contracts",
+      "top5_titles_baseline": [
+        "Interacting with the Internet of Things using Smart Contracts and Blockchain Technologies",
+        "A Blockchain-Based Approach for Collaborative Formalization of Mathematics and Programs",
+        "PiChu: Accelerating Block Broadcasting in Blockchain Networks with Pipelining and Chunking",
+        "LedgerGuard: Improving Blockchain Ledger Dependability",
+        "A Time-Bound Signature Scheme for Blockchains"
+      ],
+      "top5_relevant_baseline": [
+        false,
+        true,
+        false,
+        false,
+        true
+      ],
+      "top5_titles_llm": [
+        "Interacting with the Internet of Things using Smart Contracts and Blockchain Technologies",
+        "SoK: Security and Privacy of AI Agents for Blockchain",
+        "SmartOil: Blockchain and smart contract-based oil supply chain management",
+        "A Blockchain-Based Approach for Collaborative Formalization of Mathematics and Programs",
+        "Customer Data Sharing Platform: A Blockchain-Based Shopping Cart"
+      ],
+      "top5_relevant_llm": [
+        false,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "qid": "T3",
+      "category": "noisy",
+      "query": "block chian smrt contractz",
+      "model": "bm25",
+      "model_name": "BM25 (Okapi)",
+      "AP_baseline": 0.7126089631038699,
+      "AP_llm": 0.904716880661165,
+      "delta_AP": 0.19210791755729506,
+      "P10_baseline": 0.8,
+      "P10_llm": 0.9,
+      "delta_P10": 0.09999999999999998,
+      "expanded_baseline": "block chian sort contract",
+      "expanded_llm": "block chian sort contract smart contract blockchain smart contracts",
+      "top5_titles_baseline": [
+        "A Blockchain-Based Approach for Collaborative Formalization of Mathematics and Programs",
+        "The DGLD Cross-Chain Minting Exploit: How an OP Stack Bridge Vulnerability Let Attackers Print Gold-Backed Tokens From Nothing",
+        "Blockchain",
+        "GitHub README: openblockchains/awesome-blockchains",
+        "A Time-Bound Signature Scheme for Blockchains"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "A Blockchain-Based Approach for Collaborative Formalization of Mathematics and Programs",
+        "Interacting with the Internet of Things using Smart Contracts and Blockchain Technologies",
+        "GitHub README: rust-in-blockchain/awesome-blockchain-rust",
+        "SmartOil: Blockchain and smart contract-based oil supply chain management",
+        "Blockchain"
+      ],
+      "top5_relevant_llm": [
+        true,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "qid": "T3",
+      "category": "noisy",
+      "query": "block chian smrt contractz",
+      "model": "embedding",
+      "model_name": "Embedding (LSI / SVD-300)",
+      "AP_baseline": 0.6028605535542281,
+      "AP_llm": 0.7424213254417346,
+      "delta_AP": 0.13956077188750649,
+      "P10_baseline": 0.5,
+      "P10_llm": 0.9,
+      "delta_P10": 0.4,
+      "expanded_baseline": "block chian sort contract",
+      "expanded_llm": "block chian sort contract smart contract blockchain smart contracts",
+      "top5_titles_baseline": [
+        "PiChu: Accelerating Block Broadcasting in Blockchain Networks with Pipelining and Chunking",
+        "A Time-Bound Signature Scheme for Blockchains",
+        "Customer Data Sharing Platform: A Blockchain-Based Shopping Cart",
+        "Interacting with the Internet of Things using Smart Contracts and Blockchain Technologies",
+        "A Blockchain-Based Approach for Collaborative Formalization of Mathematics and Programs"
+      ],
+      "top5_relevant_baseline": [
+        false,
+        true,
+        true,
+        false,
+        true
+      ],
+      "top5_titles_llm": [
+        "Interacting with the Internet of Things using Smart Contracts and Blockchain Technologies",
+        "Customer Data Sharing Platform: A Blockchain-Based Shopping Cart",
+        "A Time-Bound Signature Scheme for Blockchains",
+        "SmartOil: Blockchain and smart contract-based oil supply chain management",
+        "SoK: Security and Privacy of AI Agents for Blockchain"
+      ],
+      "top5_relevant_llm": [
+        false,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "qid": "T4",
+      "category": "noisy",
+      "query": "cybersec atacks IOT devises",
+      "model": "vsm",
+      "model_name": "VSM (TF-IDF + Cosine)",
+      "AP_baseline": 0.33595106801750557,
+      "AP_llm": 0.3357567354350282,
+      "delta_AP": -0.0001943325824773634,
+      "P10_baseline": 0.4,
+      "P10_llm": 0.6,
+      "delta_P10": 0.19999999999999996,
+      "expanded_baseline": "cybersex attacks iot devises",
+      "expanded_llm": "cybersex attacks iot internet of things devises internet of things cybersecurity threats\n\niot device security risks\n\ncybersecurity vulnerabilities in iot devices",
+      "top5_titles_baseline": [
+        "A Language for Modelling False Data Injection Attacks in Internet of Things",
+        "Securing the Internet of Things in the Age of Machine Learning and Software-defined Networking",
+        "Continuous risk assessment in secure DevOps",
+        "Anatomy of a Supply Chain Attack: How LiteLLM Was Weaponized in 6 Hours",
+        "A Web-Based IDE for DevOps Learning in Software Engineering Higher Education"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "top5_titles_llm": [
+        "Securing the Internet of Things in the Age of Machine Learning and Software-defined Networking",
+        "Interacting with the Internet of Things using Smart Contracts and Blockchain Technologies",
+        "Blockchain for Internet of Things: A Survey",
+        "Cybersecurity Awareness",
+        "Internet of Things: An Overview"
+      ],
+      "top5_relevant_llm": [
+        true,
+        false,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "qid": "T4",
+      "category": "noisy",
+      "query": "cybersec atacks IOT devises",
+      "model": "bm25",
+      "model_name": "BM25 (Okapi)",
+      "AP_baseline": 0.5030450871639917,
+      "AP_llm": 0.5834610519744927,
+      "delta_AP": 0.08041596481050106,
+      "P10_baseline": 0.8,
+      "P10_llm": 0.7,
+      "delta_P10": -0.10000000000000009,
+      "expanded_baseline": "cybersex attacks iot devises",
+      "expanded_llm": "cybersex attacks iot internet of things devises internet of things cybersecurity threats\n\niot device security risks\n\ncybersecurity vulnerabilities in iot devices",
+      "top5_titles_baseline": [
+        "Continuous risk assessment in secure DevOps",
+        "A Web-Based IDE for DevOps Learning in Software Engineering Higher Education",
+        "A Language for Modelling False Data Injection Attacks in Internet of Things",
+        "Securing the Internet of Things in the Age of Machine Learning and Software-defined Networking",
+        "Autonomous Low Power IoT System Architecture for Cybersecurity Monitoring"
+      ],
+      "top5_relevant_baseline": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "Internet of things",
+        "Securing the Internet of Things in the Age of Machine Learning and Software-defined Networking",
+        "Threats and Security Strategies for IoMT Infusion Pumps",
+        "Access-based Lightweight Physical Layer Authentication for the Internet of Things Devices",
+        "Computer security"
+      ],
+      "top5_relevant_llm": [
+        true,
+        true,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "qid": "T4",
+      "category": "noisy",
+      "query": "cybersec atacks IOT devises",
+      "model": "embedding",
+      "model_name": "Embedding (LSI / SVD-300)",
+      "AP_baseline": 0.42250712177594835,
+      "AP_llm": 0.3419309417117237,
+      "delta_AP": -0.08057618006422462,
+      "P10_baseline": 0.7,
+      "P10_llm": 0.6,
+      "delta_P10": -0.09999999999999998,
+      "expanded_baseline": "cybersex attacks iot devises",
+      "expanded_llm": "cybersex attacks iot internet of things devises internet of things cybersecurity threats\n\niot device security risks\n\ncybersecurity vulnerabilities in iot devices",
+      "top5_titles_baseline": [
+        "A Language for Modelling False Data Injection Attacks in Internet of Things",
+        "Securing the Internet of Things in the Age of Machine Learning and Software-defined Networking",
+        "Anatomy of a Supply Chain Attack: How LiteLLM Was Weaponized in 6 Hours",
+        "Blockchain for Internet of Things: A Survey",
+        "Autonomous Low Power IoT System Architecture for Cybersecurity Monitoring"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "Securing the Internet of Things in the Age of Machine Learning and Software-defined Networking",
+        "Interacting with the Internet of Things using Smart Contracts and Blockchain Technologies",
+        "Cybersecurity Awareness",
+        "Blockchain for Internet of Things: A Survey",
+        "Internet of Things: An Overview"
+      ],
+      "top5_relevant_llm": [
+        true,
+        false,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "qid": "T5",
+      "category": "noisy",
+      "query": "DEvOps pipline kubernates",
+      "model": "vsm",
+      "model_name": "VSM (TF-IDF + Cosine)",
+      "AP_baseline": 0.446169933931126,
+      "AP_llm": 0.4880214228753071,
+      "delta_AP": 0.041851488944181114,
+      "P10_baseline": 0.8,
+      "P10_llm": 0.7,
+      "delta_P10": -0.10000000000000009,
+      "expanded_baseline": "devons pipeline hibernates",
+      "expanded_llm": "devons pipeline hibernates continuous integration, cloud management, container orchestration",
+      "top5_titles_baseline": [
+        "DevOps Automation Pipeline Deployment with IaC (Infrastructure as Code)",
+        "Integration of Security Standards in DevOps Pipelines: An Industry Case Study",
+        "PiChu: Accelerating Block Broadcasting in Blockchain Networks with Pipelining and Chunking",
+        "Harnessing the Potential of Blockchain in DevOps: A Framework for Distributed Integration and Development",
+        "Your package was compromised. How do you prove which version you actually shipped?"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "A Mixed Method Study of DevOps Challenges",
+        "DevOps Automation Pipeline Deployment with IaC (Infrastructure as Code)",
+        "Integration of Security Standards in DevOps Pipelines: An Industry Case Study",
+        "Orchestration in the Cloud-to-Things Compute Continuum: Taxonomy, Survey and Future Directions",
+        "Service Provider DevOps network capabilities and tools"
+      ],
+      "top5_relevant_llm": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "qid": "T5",
+      "category": "noisy",
+      "query": "DEvOps pipline kubernates",
+      "model": "bm25",
+      "model_name": "BM25 (Okapi)",
+      "AP_baseline": 0.4314444036134903,
+      "AP_llm": 0.6265235692748458,
+      "delta_AP": 0.19507916566135547,
+      "P10_baseline": 0.8,
+      "P10_llm": 0.8,
+      "delta_P10": 0.0,
+      "expanded_baseline": "devons pipeline hibernates",
+      "expanded_llm": "devons pipeline hibernates continuous integration, cloud management, container orchestration",
+      "top5_titles_baseline": [
+        "DevOps Automation Pipeline Deployment with IaC (Infrastructure as Code)",
+        "Integration of Security Standards in DevOps Pipelines: An Industry Case Study",
+        "PiChu: Accelerating Block Broadcasting in Blockchain Networks with Pipelining and Chunking",
+        "Your package was compromised. How do you prove which version you actually shipped?",
+        "Automating Cross-Posting with Attributed Unsplash Cover Images"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "GitHub README: wmariuss/awesome-devops",
+        "A Mixed Method Study of DevOps Challenges",
+        "GitHub README: devtoolsd/awesome-cloud",
+        "GitHub README: awesome-soft/awesome-devops",
+        "GitHub README: rohitg00/awesome-devops-mcp-servers"
+      ],
+      "top5_relevant_llm": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "qid": "T5",
+      "category": "noisy",
+      "query": "DEvOps pipline kubernates",
+      "model": "embedding",
+      "model_name": "Embedding (LSI / SVD-300)",
+      "AP_baseline": 0.47742542408101285,
+      "AP_llm": 0.5174522521805411,
+      "delta_AP": 0.04002682809952829,
+      "P10_baseline": 0.9,
+      "P10_llm": 0.8,
+      "delta_P10": -0.09999999999999998,
+      "expanded_baseline": "devons pipeline hibernates",
+      "expanded_llm": "devons pipeline hibernates continuous integration, cloud management, container orchestration",
+      "top5_titles_baseline": [
+        "DevOps Automation Pipeline Deployment with IaC (Infrastructure as Code)",
+        "Integration of Security Standards in DevOps Pipelines: An Industry Case Study",
+        "PiChu: Accelerating Block Broadcasting in Blockchain Networks with Pipelining and Chunking",
+        "Automating Cross-Posting with Attributed Unsplash Cover Images",
+        "Your package was compromised. How do you prove which version you actually shipped?"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "DevOps Automation Pipeline Deployment with IaC (Infrastructure as Code)",
+        "A Mixed Method Study of DevOps Challenges",
+        "GitHub README: devtoolsd/awesome-cloud",
+        "GitHub README: wmariuss/awesome-devops",
+        "Orchestration in the Cloud-to-Things Compute Continuum: Taxonomy, Survey and Future Directions"
+      ],
+      "top5_relevant_llm": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    }
+  ],
+  "wins": [
+    {
+      "qid": "T5",
+      "category": "noisy",
+      "query": "DEvOps pipline kubernates",
+      "model": "bm25",
+      "model_name": "BM25 (Okapi)",
+      "AP_baseline": 0.4314444036134903,
+      "AP_llm": 0.6265235692748458,
+      "delta_AP": 0.19507916566135547,
+      "P10_baseline": 0.8,
+      "P10_llm": 0.8,
+      "delta_P10": 0.0,
+      "expanded_baseline": "devons pipeline hibernates",
+      "expanded_llm": "devons pipeline hibernates continuous integration, cloud management, container orchestration",
+      "top5_titles_baseline": [
+        "DevOps Automation Pipeline Deployment with IaC (Infrastructure as Code)",
+        "Integration of Security Standards in DevOps Pipelines: An Industry Case Study",
+        "PiChu: Accelerating Block Broadcasting in Blockchain Networks with Pipelining and Chunking",
+        "Your package was compromised. How do you prove which version you actually shipped?",
+        "Automating Cross-Posting with Attributed Unsplash Cover Images"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "GitHub README: wmariuss/awesome-devops",
+        "A Mixed Method Study of DevOps Challenges",
+        "GitHub README: devtoolsd/awesome-cloud",
+        "GitHub README: awesome-soft/awesome-devops",
+        "GitHub README: rohitg00/awesome-devops-mcp-servers"
+      ],
+      "top5_relevant_llm": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "qid": "T3",
+      "category": "noisy",
+      "query": "block chian smrt contractz",
+      "model": "vsm",
+      "model_name": "VSM (TF-IDF + Cosine)",
+      "AP_baseline": 0.5376348116756527,
+      "AP_llm": 0.7310498157832637,
+      "delta_AP": 0.19341500410761092,
+      "P10_baseline": 0.4,
+      "P10_llm": 0.9,
+      "delta_P10": 0.5,
+      "expanded_baseline": "block chian sort contract",
+      "expanded_llm": "block chian sort contract smart contract blockchain smart contracts",
+      "top5_titles_baseline": [
+        "Interacting with the Internet of Things using Smart Contracts and Blockchain Technologies",
+        "A Blockchain-Based Approach for Collaborative Formalization of Mathematics and Programs",
+        "PiChu: Accelerating Block Broadcasting in Blockchain Networks with Pipelining and Chunking",
+        "LedgerGuard: Improving Blockchain Ledger Dependability",
+        "A Time-Bound Signature Scheme for Blockchains"
+      ],
+      "top5_relevant_baseline": [
+        false,
+        true,
+        false,
+        false,
+        true
+      ],
+      "top5_titles_llm": [
+        "Interacting with the Internet of Things using Smart Contracts and Blockchain Technologies",
+        "SoK: Security and Privacy of AI Agents for Blockchain",
+        "SmartOil: Blockchain and smart contract-based oil supply chain management",
+        "A Blockchain-Based Approach for Collaborative Formalization of Mathematics and Programs",
+        "Customer Data Sharing Platform: A Blockchain-Based Shopping Cart"
+      ],
+      "top5_relevant_llm": [
+        false,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "qid": "T3",
+      "category": "noisy",
+      "query": "block chian smrt contractz",
+      "model": "bm25",
+      "model_name": "BM25 (Okapi)",
+      "AP_baseline": 0.7126089631038699,
+      "AP_llm": 0.904716880661165,
+      "delta_AP": 0.19210791755729506,
+      "P10_baseline": 0.8,
+      "P10_llm": 0.9,
+      "delta_P10": 0.09999999999999998,
+      "expanded_baseline": "block chian sort contract",
+      "expanded_llm": "block chian sort contract smart contract blockchain smart contracts",
+      "top5_titles_baseline": [
+        "A Blockchain-Based Approach for Collaborative Formalization of Mathematics and Programs",
+        "The DGLD Cross-Chain Minting Exploit: How an OP Stack Bridge Vulnerability Let Attackers Print Gold-Backed Tokens From Nothing",
+        "Blockchain",
+        "GitHub README: openblockchains/awesome-blockchains",
+        "A Time-Bound Signature Scheme for Blockchains"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "A Blockchain-Based Approach for Collaborative Formalization of Mathematics and Programs",
+        "Interacting with the Internet of Things using Smart Contracts and Blockchain Technologies",
+        "GitHub README: rust-in-blockchain/awesome-blockchain-rust",
+        "SmartOil: Blockchain and smart contract-based oil supply chain management",
+        "Blockchain"
+      ],
+      "top5_relevant_llm": [
+        true,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "qid": "K4",
+      "category": "keyword",
+      "query": "phishing social engineering",
+      "model": "embedding",
+      "model_name": "Embedding (LSI / SVD-300)",
+      "AP_baseline": 0.4950710351141133,
+      "AP_llm": 0.6479848184394628,
+      "delta_AP": 0.15291378332534944,
+      "P10_baseline": 0.5,
+      "P10_llm": 0.8,
+      "delta_P10": 0.30000000000000004,
+      "expanded_baseline": "phishing social engineering",
+      "expanded_llm": "phishing social engineering social engineering attacks\ncyber impersonation schemes\nemail scam tactics",
+      "top5_titles_baseline": [
+        "Social engineering",
+        "AdaPhish: AI-Powered Adaptive Defense and Education Resource Against Deceptive Emails",
+        "Social Engineering in Cybersecurity: A Domain Ontology and Knowledge Graph Application Examples",
+        "\ud83e\udd16 Social Engineering in the Age of AI: New Threats, New Defenses",
+        "Exploring the Potential of Conversational AI Support for Agent-Based Social Simulation Model Design"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "top5_titles_llm": [
+        "AdaPhish: AI-Powered Adaptive Defense and Education Resource Against Deceptive Emails",
+        "Social engineering",
+        "\ud83e\udd16 Social Engineering in the Age of AI: New Threats, New Defenses",
+        "Social Engineering in Cybersecurity: A Domain Ontology and Knowledge Graph Application Examples",
+        "Social Engineering Attacks on IT Helpdesks: A Defence Guide"
+      ],
+      "top5_relevant_llm": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "qid": "N4",
+      "category": "natural_language",
+      "query": "Why is continuous integration important for modern software teams?",
+      "model": "bm25",
+      "model_name": "BM25 (Okapi)",
+      "AP_baseline": 0.44480649813592527,
+      "AP_llm": 0.5914822870976116,
+      "delta_AP": 0.14667578896168637,
+      "P10_baseline": 0.7,
+      "P10_llm": 0.9,
+      "delta_P10": 0.20000000000000007,
+      "expanded_baseline": "why is continuous integration important for modern software teams?",
+      "expanded_llm": "why is continuous integration important for modern software teams? automated testing agile development continuous deployment",
+      "top5_titles_baseline": [
+        "DevOps",
+        "Simplifying Cloud Management to Reduce Operational Risks",
+        "GitHub README: AcalephStorage/awesome-devops",
+        "Top SaaS Development Companies Helping Businesses Build Scalable Software Solutions",
+        "GitHub README: wmariuss/awesome-devops"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        false,
+        true,
+        false,
+        true
+      ],
+      "top5_titles_llm": [
+        "DevOps",
+        "GitHub README: wmariuss/awesome-devops",
+        "GitHub README: AcalephStorage/awesome-devops",
+        "Embedded DevOps: A Survey on the Application of DevOps Practices in Embedded Software and Firmware Development",
+        "Devops And Agile Methods Integrated Software Configuration Management Experience"
+      ],
+      "top5_relevant_llm": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "qid": "T3",
+      "category": "noisy",
+      "query": "block chian smrt contractz",
+      "model": "embedding",
+      "model_name": "Embedding (LSI / SVD-300)",
+      "AP_baseline": 0.6028605535542281,
+      "AP_llm": 0.7424213254417346,
+      "delta_AP": 0.13956077188750649,
+      "P10_baseline": 0.5,
+      "P10_llm": 0.9,
+      "delta_P10": 0.4,
+      "expanded_baseline": "block chian sort contract",
+      "expanded_llm": "block chian sort contract smart contract blockchain smart contracts",
+      "top5_titles_baseline": [
+        "PiChu: Accelerating Block Broadcasting in Blockchain Networks with Pipelining and Chunking",
+        "A Time-Bound Signature Scheme for Blockchains",
+        "Customer Data Sharing Platform: A Blockchain-Based Shopping Cart",
+        "Interacting with the Internet of Things using Smart Contracts and Blockchain Technologies",
+        "A Blockchain-Based Approach for Collaborative Formalization of Mathematics and Programs"
+      ],
+      "top5_relevant_baseline": [
+        false,
+        true,
+        true,
+        false,
+        true
+      ],
+      "top5_titles_llm": [
+        "Interacting with the Internet of Things using Smart Contracts and Blockchain Technologies",
+        "Customer Data Sharing Platform: A Blockchain-Based Shopping Cart",
+        "A Time-Bound Signature Scheme for Blockchains",
+        "SmartOil: Blockchain and smart contract-based oil supply chain management",
+        "SoK: Security and Privacy of AI Agents for Blockchain"
+      ],
+      "top5_relevant_llm": [
+        false,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "qid": "N4",
+      "category": "natural_language",
+      "query": "Why is continuous integration important for modern software teams?",
+      "model": "vsm",
+      "model_name": "VSM (TF-IDF + Cosine)",
+      "AP_baseline": 0.42016396296613734,
+      "AP_llm": 0.5352516234418558,
+      "delta_AP": 0.1150876604757185,
+      "P10_baseline": 0.6,
+      "P10_llm": 0.8,
+      "delta_P10": 0.20000000000000007,
+      "expanded_baseline": "why is continuous integration important for modern software teams?",
+      "expanded_llm": "why is continuous integration important for modern software teams? automated testing agile development continuous deployment",
+      "top5_titles_baseline": [
+        "DevOps A Historical Review and Future Works",
+        "On the Role of Software Architecture in DevOps Transformation: An Industrial Case Study",
+        "DevOps Automation Pipeline Deployment with IaC (Infrastructure as Code)",
+        "Devops And Agile Methods Integrated Software Configuration Management Experience",
+        "Embedded DevOps: A Survey on the Application of DevOps Practices in Embedded Software and Firmware Development"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        false,
+        true,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "Devops And Agile Methods Integrated Software Configuration Management Experience",
+        "DevOps A Historical Review and Future Works",
+        "DevOps Automation Pipeline Deployment with IaC (Infrastructure as Code)",
+        "The Integration of Agile Methodologies in DevOps Practices within the Information Technology Industry",
+        "Embedded DevOps: A Survey on the Application of DevOps Practices in Embedded Software and Firmware Development"
+      ],
+      "top5_relevant_llm": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "qid": "N4",
+      "category": "natural_language",
+      "query": "Why is continuous integration important for modern software teams?",
+      "model": "embedding",
+      "model_name": "Embedding (LSI / SVD-300)",
+      "AP_baseline": 0.4635270773444241,
+      "AP_llm": 0.5749639798676546,
+      "delta_AP": 0.11143690252323046,
+      "P10_baseline": 0.6,
+      "P10_llm": 0.8,
+      "delta_P10": 0.20000000000000007,
+      "expanded_baseline": "why is continuous integration important for modern software teams?",
+      "expanded_llm": "why is continuous integration important for modern software teams? automated testing agile development continuous deployment",
+      "top5_titles_baseline": [
+        "DevOps A Historical Review and Future Works",
+        "On the Role of Software Architecture in DevOps Transformation: An Industrial Case Study",
+        "DevOps Automation Pipeline Deployment with IaC (Infrastructure as Code)",
+        "Devops And Agile Methods Integrated Software Configuration Management Experience",
+        "Embedded DevOps: A Survey on the Application of DevOps Practices in Embedded Software and Firmware Development"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        false,
+        true,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "Devops And Agile Methods Integrated Software Configuration Management Experience",
+        "DevOps A Historical Review and Future Works",
+        "The Integration of Agile Methodologies in DevOps Practices within the Information Technology Industry",
+        "DevOps Automation Pipeline Deployment with IaC (Infrastructure as Code)",
+        "DevOps"
+      ],
+      "top5_relevant_llm": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "qid": "K3",
+      "category": "keyword",
+      "query": "intrusion detection system",
+      "model": "bm25",
+      "model_name": "BM25 (Okapi)",
+      "AP_baseline": 0.534970989019045,
+      "AP_llm": 0.6280576777045476,
+      "delta_AP": 0.09308668868550252,
+      "P10_baseline": 0.9,
+      "P10_llm": 0.9,
+      "delta_P10": 0.0,
+      "expanded_baseline": "intrusion detection system",
+      "expanded_llm": "intrusion detection system network security system\nintrusion prevention system\ncybersecurity solution",
+      "top5_titles_baseline": [
+        "Towards Autonomous Cybersecurity: An Intelligent AutoML Framework for Autonomous Intrusion Detection",
+        "GitHub README: jivoi/awesome-ml-for-cybersecurity",
+        "Applications of Artificial Intelligence Techniques to Combating Cyber Crimes: A Review",
+        "Cybersecurity for Autonomous Vehicles",
+        "Graph Mining for Cybersecurity: A Survey"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "Towards Autonomous Cybersecurity: An Intelligent AutoML Framework for Autonomous Intrusion Detection",
+        "Cybersecurity for Autonomous Vehicles",
+        "GitHub README: jivoi/awesome-ml-for-cybersecurity",
+        "Graph Mining for Cybersecurity: A Survey",
+        "Applications of Artificial Intelligence Techniques to Combating Cyber Crimes: A Review"
+      ],
+      "top5_relevant_llm": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "qid": "T4",
+      "category": "noisy",
+      "query": "cybersec atacks IOT devises",
+      "model": "bm25",
+      "model_name": "BM25 (Okapi)",
+      "AP_baseline": 0.5030450871639917,
+      "AP_llm": 0.5834610519744927,
+      "delta_AP": 0.08041596481050106,
+      "P10_baseline": 0.8,
+      "P10_llm": 0.7,
+      "delta_P10": -0.10000000000000009,
+      "expanded_baseline": "cybersex attacks iot devises",
+      "expanded_llm": "cybersex attacks iot internet of things devises internet of things cybersecurity threats\n\niot device security risks\n\ncybersecurity vulnerabilities in iot devices",
+      "top5_titles_baseline": [
+        "Continuous risk assessment in secure DevOps",
+        "A Web-Based IDE for DevOps Learning in Software Engineering Higher Education",
+        "A Language for Modelling False Data Injection Attacks in Internet of Things",
+        "Securing the Internet of Things in the Age of Machine Learning and Software-defined Networking",
+        "Autonomous Low Power IoT System Architecture for Cybersecurity Monitoring"
+      ],
+      "top5_relevant_baseline": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "Internet of things",
+        "Securing the Internet of Things in the Age of Machine Learning and Software-defined Networking",
+        "Threats and Security Strategies for IoMT Infusion Pumps",
+        "Access-based Lightweight Physical Layer Authentication for the Internet of Things Devices",
+        "Computer security"
+      ],
+      "top5_relevant_llm": [
+        true,
+        true,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "qid": "K5",
+      "category": "keyword",
+      "query": "deep learning",
+      "model": "bm25",
+      "model_name": "BM25 (Okapi)",
+      "AP_baseline": 0.4441037494448216,
+      "AP_llm": 0.51423987954149,
+      "delta_AP": 0.07013613009666836,
+      "P10_baseline": 0.6,
+      "P10_llm": 0.9,
+      "delta_P10": 0.30000000000000004,
+      "expanded_baseline": "deep learning",
+      "expanded_llm": "deep learning artificial intelligence neural networks machine learning",
+      "top5_titles_baseline": [
+        "Deep Learning in Industrial Internet of Things: Potentials, Challenges, and Emerging Applications",
+        "GitHub README: owainlewis/awesome-artificial-intelligence",
+        "GitHub README: steven2358/awesome-blockchain-ai",
+        "Edge Intelligence: Paving the Last Mile of Artificial Intelligence with Edge Computing",
+        "GitHub README: jivoi/awesome-ml-for-cybersecurity"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "Artificial intelligence",
+        "GitHub README: steven2358/awesome-blockchain-ai",
+        "GitHub README: jivoi/awesome-ml-for-cybersecurity",
+        "An Introductory Review of Spiking Neural Network and Artificial Neural Network: From Biological Intelligence to Artificial Intelligence",
+        "GitHub README: owainlewis/awesome-artificial-intelligence"
+      ],
+      "top5_relevant_llm": [
+        true,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "qid": "K4",
+      "category": "keyword",
+      "query": "phishing social engineering",
+      "model": "vsm",
+      "model_name": "VSM (TF-IDF + Cosine)",
+      "AP_baseline": 0.5475789018494781,
+      "AP_llm": 0.6087890599720214,
+      "delta_AP": 0.06121015812254327,
+      "P10_baseline": 0.9,
+      "P10_llm": 0.9,
+      "delta_P10": 0.0,
+      "expanded_baseline": "phishing social engineering",
+      "expanded_llm": "phishing social engineering social engineering attacks\ncyber impersonation schemes\nemail scam tactics",
+      "top5_titles_baseline": [
+        "Social engineering",
+        "AdaPhish: AI-Powered Adaptive Defense and Education Resource Against Deceptive Emails",
+        "Social Engineering in Cybersecurity: A Domain Ontology and Knowledge Graph Application Examples",
+        "\ud83e\udd16 Social Engineering in the Age of AI: New Threats, New Defenses",
+        "GitHub README: ducducuc111/Awesome-social-engineering"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "AdaPhish: AI-Powered Adaptive Defense and Education Resource Against Deceptive Emails",
+        "Social engineering",
+        "Social Engineering in Cybersecurity: A Domain Ontology and Knowledge Graph Application Examples",
+        "\ud83e\udd16 Social Engineering in the Age of AI: New Threats, New Defenses",
+        "Social Engineering Attacks on IT Helpdesks: A Defence Guide"
+      ],
+      "top5_relevant_llm": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "losses": [
+    {
+      "qid": "A2",
+      "category": "ambiguous",
+      "query": "python",
+      "model": "vsm",
+      "model_name": "VSM (TF-IDF + Cosine)",
+      "AP_baseline": 0.971472772460974,
+      "AP_llm": 0.33934142932156625,
+      "delta_AP": -0.6321313431394078,
+      "P10_baseline": 1.0,
+      "P10_llm": 0.3,
+      "delta_P10": -0.7,
+      "expanded_baseline": "python",
+      "expanded_llm": "python interpretable scripting language\ndynamic general purpose programming language\nhigh-level scripting language",
+      "top5_titles_baseline": [
+        "Nmag micromagnetic simulation tool - software engineering lessons learned",
+        "Piquasso: A Photonic Quantum Computer Simulation Software Platform",
+        "GitHub README: bramathon/awesome-quantum-computing",
+        "Your package was compromised. How do you prove which version you actually shipped?",
+        "BlockSim: An Extensible Simulation Tool for Blockchain Systems"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "Engineering Tagging Languages for DSLs",
+        "How We Built a Conversational Layer to Control Cloud Android Devices",
+        "A Language for Modelling False Data Injection Attacks in Internet of Things",
+        "Cybersecurity Dynamics",
+        "Piquasso: A Photonic Quantum Computer Simulation Software Platform"
+      ],
+      "top5_relevant_llm": [
+        false,
+        false,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "qid": "A2",
+      "category": "ambiguous",
+      "query": "python",
+      "model": "embedding",
+      "model_name": "Embedding (LSI / SVD-300)",
+      "AP_baseline": 0.9692084012599997,
+      "AP_llm": 0.39108222142366644,
+      "delta_AP": -0.5781261798363333,
+      "P10_baseline": 1.0,
+      "P10_llm": 0.4,
+      "delta_P10": -0.6,
+      "expanded_baseline": "python",
+      "expanded_llm": "python interpretable scripting language\ndynamic general purpose programming language\nhigh-level scripting language",
+      "top5_titles_baseline": [
+        "Nmag micromagnetic simulation tool - software engineering lessons learned",
+        "GitHub README: bramathon/awesome-quantum-computing",
+        "Piquasso: A Photonic Quantum Computer Simulation Software Platform",
+        "Probabilistic Graph Neural Inference for heritage language revitalization programs across multilingual stakeholder groups",
+        "Physics-Augmented Diffusion Modeling for heritage language revitalization programs with zero-trust governance guarantees"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "Engineering Tagging Languages for DSLs",
+        "Language as a Tool of Control in \"Brave New World\"",
+        "Nmag micromagnetic simulation tool - software engineering lessons learned",
+        "Piquasso: A Photonic Quantum Computer Simulation Software Platform",
+        "A Language for Modelling False Data Injection Attacks in Internet of Things"
+      ],
+      "top5_relevant_llm": [
+        false,
+        false,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "qid": "A2",
+      "category": "ambiguous",
+      "query": "python",
+      "model": "bm25",
+      "model_name": "BM25 (Okapi)",
+      "AP_baseline": 0.971472772460974,
+      "AP_llm": 0.5513017263947664,
+      "delta_AP": -0.4201710460662076,
+      "P10_baseline": 1.0,
+      "P10_llm": 0.9,
+      "delta_P10": -0.09999999999999998,
+      "expanded_baseline": "python",
+      "expanded_llm": "python interpretable scripting language\ndynamic general purpose programming language\nhigh-level scripting language",
+      "top5_titles_baseline": [
+        "GitHub README: bramathon/awesome-quantum-computing",
+        "GitHub README: neomatrix369/awesome-ai-ml-dl",
+        "Nmag micromagnetic simulation tool - software engineering lessons learned",
+        "I Used a Real Quantum Computer to Generate Art - And the Randomness Is Nothing Like What Algorithms Produce",
+        "Your package was compromised. How do you prove which version you actually shipped?"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "How We Built a Conversational Layer to Control Cloud Android Devices",
+        "Human-Aligned Decision Transformers for heritage language revitalization programs with embodied agent feedback loops",
+        "SNC: A Cloud Service Platform for Symbolic-Numeric Computation using Just-In-Time Compilation",
+        "Probabilistic Graph Neural Inference for heritage language revitalization programs across multilingual stakeholder groups",
+        "GitHub README: HQarroum/awesome-iot"
+      ],
+      "top5_relevant_llm": [
+        false,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "qid": "A3",
+      "category": "ambiguous",
+      "query": "mining",
+      "model": "vsm",
+      "model_name": "VSM (TF-IDF + Cosine)",
+      "AP_baseline": 0.7641764598904007,
+      "AP_llm": 0.43555588331068806,
+      "delta_AP": -0.32862057657971266,
+      "P10_baseline": 0.9,
+      "P10_llm": 0.5,
+      "delta_P10": -0.4,
+      "expanded_baseline": "mining",
+      "expanded_llm": "mining excavation digging extraction",
+      "top5_titles_baseline": [
+        "Graph Mining for Cybersecurity: A Survey",
+        "Oceanic Games: Centralization Risks and Incentives in Blockchain Mining",
+        "OAK4XAI: Model towards Out-Of-Box eXplainable Artificial Intelligence for Digital Agriculture",
+        "Process-Driven Visual Analysis of Cybersecurity Capture the Flag Exercises",
+        "Blockchain in Space Industry: Challenges and Solutions"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "Graph Mining for Cybersecurity: A Survey",
+        "Oceanic Games: Centralization Risks and Incentives in Blockchain Mining",
+        "Quantum computing and information extraction for a dynamical quantum system",
+        "Label-dependent Feature Extraction in Social Networks for Node Classification",
+        "Human-in-the-loop Artificial Intelligence"
+      ],
+      "top5_relevant_llm": [
+        true,
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "qid": "A3",
+      "category": "ambiguous",
+      "query": "mining",
+      "model": "embedding",
+      "model_name": "Embedding (LSI / SVD-300)",
+      "AP_baseline": 0.6599510215874995,
+      "AP_llm": 0.38607161862919653,
+      "delta_AP": -0.273879402958303,
+      "P10_baseline": 0.9,
+      "P10_llm": 0.4,
+      "delta_P10": -0.5,
+      "expanded_baseline": "mining",
+      "expanded_llm": "mining excavation digging extraction",
+      "top5_titles_baseline": [
+        "Oceanic Games: Centralization Risks and Incentives in Blockchain Mining",
+        "Graph Mining for Cybersecurity: A Survey",
+        "OAK4XAI: Model towards Out-Of-Box eXplainable Artificial Intelligence for Digital Agriculture",
+        "Process-Driven Visual Analysis of Cybersecurity Capture the Flag Exercises",
+        "Send SMS Messages From Your IoT Projects Using Wia & Twilio"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "top5_titles_llm": [
+        "Oceanic Games: Centralization Risks and Incentives in Blockchain Mining",
+        "Label-dependent Feature Extraction in Social Networks for Node Classification",
+        "Human-in-the-loop Artificial Intelligence",
+        "Graph Mining for Cybersecurity: A Survey",
+        "Quantum computing and information extraction for a dynamical quantum system"
+      ],
+      "top5_relevant_llm": [
+        true,
+        false,
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "qid": "A3",
+      "category": "ambiguous",
+      "query": "mining",
+      "model": "bm25",
+      "model_name": "BM25 (Okapi)",
+      "AP_baseline": 0.7438043716611693,
+      "AP_llm": 0.47380286129677696,
+      "delta_AP": -0.27000151036439235,
+      "P10_baseline": 0.9,
+      "P10_llm": 0.6,
+      "delta_P10": -0.30000000000000004,
+      "expanded_baseline": "mining",
+      "expanded_llm": "mining excavation digging extraction",
+      "top5_titles_baseline": [
+        "Oceanic Games: Centralization Risks and Incentives in Blockchain Mining",
+        "Graph Mining for Cybersecurity: A Survey",
+        "OAK4XAI: Model towards Out-Of-Box eXplainable Artificial Intelligence for Digital Agriculture",
+        "Send SMS Messages From Your IoT Projects Using Wia & Twilio",
+        "GitHub README: jivoi/awesome-ml-for-cybersecurity"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "top5_titles_llm": [
+        "Human-in-the-loop Artificial Intelligence",
+        "Self-Supervised Temporal Pattern Mining for satellite anomaly response operations for extreme data sparsity scenarios",
+        "Oceanic Games: Centralization Risks and Incentives in Blockchain Mining",
+        "Graph Mining for Cybersecurity: A Survey",
+        "OAK4XAI: Model towards Out-Of-Box eXplainable Artificial Intelligence for Digital Agriculture"
+      ],
+      "top5_relevant_llm": [
+        false,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "qid": "A1",
+      "category": "ambiguous",
+      "query": "cloud security",
+      "model": "bm25",
+      "model_name": "BM25 (Okapi)",
+      "AP_baseline": 0.655841388654469,
+      "AP_llm": 0.4179384553443078,
+      "delta_AP": -0.23790293331016116,
+      "P10_baseline": 0.9,
+      "P10_llm": 0.5,
+      "delta_P10": -0.4,
+      "expanded_baseline": "cloud security",
+      "expanded_llm": "cloud security cloud security\ncybersecurity as a service\nvirtual private cloud security",
+      "top5_titles_baseline": [
+        "Emerging Security Challenges of Cloud Virtual Infrastructure",
+        "Towards Confidential Computing: A Secure Cloud Architecture for Big Data Analytics and AI",
+        "Simplifying Cloud Management to Reduce Operational Risks",
+        "GitHub README: devtoolsd/awesome-cloud",
+        "Cloud computing"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "Cloud computing",
+        "Emerging Security Challenges of Cloud Virtual Infrastructure",
+        "GitHub README: wmariuss/awesome-devops",
+        "GitHub README: fabacab/awesome-cybersecurity-blueteam",
+        "Ontological Approach toward Cybersecurity in Cloud Computing"
+      ],
+      "top5_relevant_llm": [
+        true,
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "qid": "A4",
+      "category": "ambiguous",
+      "query": "agent",
+      "model": "vsm",
+      "model_name": "VSM (TF-IDF + Cosine)",
+      "AP_baseline": 0.5051547869105151,
+      "AP_llm": 0.31376003920725926,
+      "delta_AP": -0.19139474770325582,
+      "P10_baseline": 0.8,
+      "P10_llm": 0.5,
+      "delta_P10": -0.30000000000000004,
+      "expanded_baseline": "agent",
+      "expanded_llm": "agent representative, intermediary, mediator",
+      "top5_titles_baseline": [
+        "Artificial Decision Making Under Uncertainty in Intelligent Buildings",
+        "Sense-Deliberate-Act Cognitive Agents for Sense-Compute-Control Applications in the Internet of Things &amp; Services",
+        "SoK: Security and Privacy of AI Agents for Blockchain",
+        "DevOps-Gym: Benchmarking AI Agents in Software DevOps Cycle",
+        "Creative Problem Solving in Artificially Intelligent Agents: A Survey and Framework"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "top5_titles_llm": [
+        "A trustless society? A political look at the blockchain vision",
+        "Generative Simulation Benchmarking for sustainable aquaculture monitoring systems with ethical auditability baked in",
+        "Artificial Decision Making Under Uncertainty in Intelligent Buildings",
+        "Turning disruptive power of Blockchain in the insurance market into innovative opportunities",
+        "Sense-Deliberate-Act Cognitive Agents for Sense-Compute-Control Applications in the Internet of Things &amp; Services"
+      ],
+      "top5_relevant_llm": [
+        false,
+        false,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "qid": "A4",
+      "category": "ambiguous",
+      "query": "agent",
+      "model": "bm25",
+      "model_name": "BM25 (Okapi)",
+      "AP_baseline": 0.45871558642883165,
+      "AP_llm": 0.2967938796530159,
+      "delta_AP": -0.16192170677581574,
+      "P10_baseline": 0.7,
+      "P10_llm": 0.3,
+      "delta_P10": -0.39999999999999997,
+      "expanded_baseline": "agent",
+      "expanded_llm": "agent representative, intermediary, mediator",
+      "top5_titles_baseline": [
+        "Sense-Deliberate-Act Cognitive Agents for Sense-Compute-Control Applications in the Internet of Things &amp; Services",
+        "DevOps-Gym: Benchmarking AI Agents in Software DevOps Cycle",
+        "Artificial Decision Making Under Uncertainty in Intelligent Buildings",
+        "Awesome LLM Apps: Agents & RAG Showcase",
+        "SoK: Security and Privacy of AI Agents for Blockchain"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        false,
+        true,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "Generative Simulation Benchmarking for sustainable aquaculture monitoring systems with ethical auditability baked in",
+        "A trustless society? A political look at the blockchain vision",
+        "Turning disruptive power of Blockchain in the insurance market into innovative opportunities",
+        "The Cost of Executing Business Processes on Next-Generation Blockchains: The Case of Algorand",
+        "Why Multi-Factor Authentication Won't Stop Social Engineering Attacks"
+      ],
+      "top5_relevant_llm": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "qid": "A5",
+      "category": "ambiguous",
+      "query": "network",
+      "model": "vsm",
+      "model_name": "VSM (TF-IDF + Cosine)",
+      "AP_baseline": 0.4255466517172828,
+      "AP_llm": 0.28237835792346533,
+      "delta_AP": -0.14316829379381746,
+      "P10_baseline": 0.4,
+      "P10_llm": 0.4,
+      "delta_P10": 0.0,
+      "expanded_baseline": "network",
+      "expanded_llm": "network computer system, connection, infrastructure",
+      "top5_titles_baseline": [
+        "Quantifying Social Network Dynamics",
+        "Optimizing Distributed Networking with Big Data Scheduling and Cloud Computing",
+        "Label-dependent Feature Extraction in Social Networks for Node Classification",
+        "An Introductory Review of Spiking Neural Network and Artificial Neural Network: From Biological Intelligence to Artificial Intelligence",
+        "Towards Trusted Social Networks with Blockchain Technology"
+      ],
+      "top5_relevant_baseline": [
+        false,
+        true,
+        false,
+        false,
+        false
+      ],
+      "top5_titles_llm": [
+        "Emerging Security Challenges of Cloud Virtual Infrastructure",
+        "Optimizing Distributed Networking with Big Data Scheduling and Cloud Computing",
+        "Privacy Preservation Technologies in Internet of Things",
+        "Dynamic Connectivity Game for Adversarial Internet of Battlefield Things Systems",
+        "ChainSplitter: Towards Blockchain-based Industrial IoT Architecture for Supporting Hierarchical Storage"
+      ],
+      "top5_relevant_llm": [
+        false,
+        true,
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "qid": "A4",
+      "category": "ambiguous",
+      "query": "agent",
+      "model": "embedding",
+      "model_name": "Embedding (LSI / SVD-300)",
+      "AP_baseline": 0.48218611609172146,
+      "AP_llm": 0.3474875559135105,
+      "delta_AP": -0.13469856017821097,
+      "P10_baseline": 0.8,
+      "P10_llm": 0.7,
+      "delta_P10": -0.10000000000000009,
+      "expanded_baseline": "agent",
+      "expanded_llm": "agent representative, intermediary, mediator",
+      "top5_titles_baseline": [
+        "Sense-Deliberate-Act Cognitive Agents for Sense-Compute-Control Applications in the Internet of Things &amp; Services",
+        "Artificial Decision Making Under Uncertainty in Intelligent Buildings",
+        "DevOps-Gym: Benchmarking AI Agents in Software DevOps Cycle",
+        "Death and Suicide in Universal Artificial Intelligence",
+        "Awesome LLM Apps: Agents & RAG Showcase"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "A trustless society? A political look at the blockchain vision",
+        "DevOps-Gym: Benchmarking AI Agents in Software DevOps Cycle",
+        "Sense-Deliberate-Act Cognitive Agents for Sense-Compute-Control Applications in the Internet of Things &amp; Services",
+        "Artificial Decision Making Under Uncertainty in Intelligent Buildings",
+        "SoK: Security and Privacy of AI Agents for Blockchain"
+      ],
+      "top5_relevant_llm": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "qid": "A5",
+      "category": "ambiguous",
+      "query": "network",
+      "model": "embedding",
+      "model_name": "Embedding (LSI / SVD-300)",
+      "AP_baseline": 0.4107681746194014,
+      "AP_llm": 0.29382806925571353,
+      "delta_AP": -0.11694010536368787,
+      "P10_baseline": 0.3,
+      "P10_llm": 0.4,
+      "delta_P10": 0.10000000000000003,
+      "expanded_baseline": "network",
+      "expanded_llm": "network computer system, connection, infrastructure",
+      "top5_titles_baseline": [
+        "Quantifying Social Network Dynamics",
+        "Label-dependent Feature Extraction in Social Networks for Node Classification",
+        "Multi-layered Social Networks",
+        "Optimizing Distributed Networking with Big Data Scheduling and Cloud Computing",
+        "An Introductory Review of Spiking Neural Network and Artificial Neural Network: From Biological Intelligence to Artificial Intelligence"
+      ],
+      "top5_relevant_baseline": [
+        false,
+        false,
+        false,
+        true,
+        false
+      ],
+      "top5_titles_llm": [
+        "Emerging Security Challenges of Cloud Virtual Infrastructure",
+        "(MC2)2: A Generic Decision-Making Framework and its Application to Cloud Computing",
+        "Optimizing Distributed Networking with Big Data Scheduling and Cloud Computing",
+        "Dynamic Connectivity Game for Adversarial Internet of Battlefield Things Systems",
+        "ChainSplitter: Towards Blockchain-based Industrial IoT Architecture for Supporting Hierarchical Storage"
+      ],
+      "top5_relevant_llm": [
+        false,
+        false,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "qid": "T1",
+      "category": "noisy",
+      "query": "machne lerning algoritms",
+      "model": "embedding",
+      "model_name": "Embedding (LSI / SVD-300)",
+      "AP_baseline": 0.5510895775009443,
+      "AP_llm": 0.468048777258953,
+      "delta_AP": -0.08304080024199134,
+      "P10_baseline": 0.7,
+      "P10_llm": 0.4,
+      "delta_P10": -0.29999999999999993,
+      "expanded_baseline": "machine learning algorithms",
+      "expanded_llm": "machine learning algorithms machine learning algorithms artificial intelligence deep learning",
+      "top5_titles_baseline": [
+        "QAISim: A Toolkit for Modeling and Simulation of AI in Quantum Cloud Computing Environments",
+        "Application of Selective Algorithm for Effective Resource Provisioning in Cloud Computing Environment",
+        "Semisupervised Anomaly Detection using Support Vector Regression with Quantum Kernel",
+        "The Role of Machine Learning in Cybersecurity",
+        "Securing the Internet of Things in the Age of Machine Learning and Software-defined Networking"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        false,
+        true,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "Watershed of Artificial Intelligence: Human Intelligence, Machine Intelligence, and Biological Intelligence",
+        "Tests of Machine Intelligence",
+        "Enterprise AI Canvas -- Integrating Artificial Intelligence into Business",
+        "A Definition of Artificial Intelligence",
+        "QAISim: A Toolkit for Modeling and Simulation of AI in Quantum Cloud Computing Environments"
+      ],
+      "top5_relevant_llm": [
+        false,
+        false,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "qid": "T4",
+      "category": "noisy",
+      "query": "cybersec atacks IOT devises",
+      "model": "embedding",
+      "model_name": "Embedding (LSI / SVD-300)",
+      "AP_baseline": 0.42250712177594835,
+      "AP_llm": 0.3419309417117237,
+      "delta_AP": -0.08057618006422462,
+      "P10_baseline": 0.7,
+      "P10_llm": 0.6,
+      "delta_P10": -0.09999999999999998,
+      "expanded_baseline": "cybersex attacks iot devises",
+      "expanded_llm": "cybersex attacks iot internet of things devises internet of things cybersecurity threats\n\niot device security risks\n\ncybersecurity vulnerabilities in iot devices",
+      "top5_titles_baseline": [
+        "A Language for Modelling False Data Injection Attacks in Internet of Things",
+        "Securing the Internet of Things in the Age of Machine Learning and Software-defined Networking",
+        "Anatomy of a Supply Chain Attack: How LiteLLM Was Weaponized in 6 Hours",
+        "Blockchain for Internet of Things: A Survey",
+        "Autonomous Low Power IoT System Architecture for Cybersecurity Monitoring"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "Securing the Internet of Things in the Age of Machine Learning and Software-defined Networking",
+        "Interacting with the Internet of Things using Smart Contracts and Blockchain Technologies",
+        "Cybersecurity Awareness",
+        "Blockchain for Internet of Things: A Survey",
+        "Internet of Things: An Overview"
+      ],
+      "top5_relevant_llm": [
+        true,
+        false,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "qid": "A1",
+      "category": "ambiguous",
+      "query": "cloud security",
+      "model": "embedding",
+      "model_name": "Embedding (LSI / SVD-300)",
+      "AP_baseline": 0.3370561082335274,
+      "AP_llm": 0.25706347812336017,
+      "delta_AP": -0.07999263011016722,
+      "P10_baseline": 0.5,
+      "P10_llm": 0.4,
+      "delta_P10": -0.09999999999999998,
+      "expanded_baseline": "cloud security",
+      "expanded_llm": "cloud security cloud security\ncybersecurity as a service\nvirtual private cloud security",
+      "top5_titles_baseline": [
+        "Towards Confidential Computing: A Secure Cloud Architecture for Big Data Analytics and AI",
+        "Emerging Security Challenges of Cloud Virtual Infrastructure",
+        "Research Challenges for Enterprise Cloud Computing",
+        "Ontological Approach toward Cybersecurity in Cloud Computing",
+        "Cybersecurity in the AWS Cloud"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "top5_titles_llm": [
+        "Emerging Security Challenges of Cloud Virtual Infrastructure",
+        "Cybersecurity in the AWS Cloud",
+        "Ontological Approach toward Cybersecurity in Cloud Computing",
+        "Cybersecurity as a Service",
+        "Towards Confidential Computing: A Secure Cloud Architecture for Big Data Analytics and AI"
+      ],
+      "top5_relevant_llm": [
+        true,
+        false,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "qid": "A1",
+      "category": "ambiguous",
+      "query": "cloud security",
+      "model": "vsm",
+      "model_name": "VSM (TF-IDF + Cosine)",
+      "AP_baseline": 0.3411071940981564,
+      "AP_llm": 0.2617379402269617,
+      "delta_AP": -0.0793692538711947,
+      "P10_baseline": 0.5,
+      "P10_llm": 0.3,
+      "delta_P10": -0.2,
+      "expanded_baseline": "cloud security",
+      "expanded_llm": "cloud security cloud security\ncybersecurity as a service\nvirtual private cloud security",
+      "top5_titles_baseline": [
+        "Towards Confidential Computing: A Secure Cloud Architecture for Big Data Analytics and AI",
+        "Emerging Security Challenges of Cloud Virtual Infrastructure",
+        "Research Challenges for Enterprise Cloud Computing",
+        "Cybersecurity in the AWS Cloud",
+        "Ontological Approach toward Cybersecurity in Cloud Computing"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "top5_titles_llm": [
+        "Emerging Security Challenges of Cloud Virtual Infrastructure",
+        "Cybersecurity in the AWS Cloud",
+        "Ontological Approach toward Cybersecurity in Cloud Computing",
+        "Towards Confidential Computing: A Secure Cloud Architecture for Big Data Analytics and AI",
+        "Performance Measurement of Cloud Computing Services"
+      ],
+      "top5_relevant_llm": [
+        true,
+        false,
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "qid": "T1",
+      "category": "noisy",
+      "query": "machne lerning algoritms",
+      "model": "vsm",
+      "model_name": "VSM (TF-IDF + Cosine)",
+      "AP_baseline": 0.5242895366688898,
+      "AP_llm": 0.4530382190292285,
+      "delta_AP": -0.0712513176396613,
+      "P10_baseline": 0.7,
+      "P10_llm": 0.6,
+      "delta_P10": -0.09999999999999998,
+      "expanded_baseline": "machine learning algorithms",
+      "expanded_llm": "machine learning algorithms machine learning algorithms artificial intelligence deep learning",
+      "top5_titles_baseline": [
+        "Enterprise AI Canvas -- Integrating Artificial Intelligence into Business",
+        "Application of Selective Algorithm for Effective Resource Provisioning in Cloud Computing Environment",
+        "Securing the Internet of Things in the Age of Machine Learning and Software-defined Networking",
+        "Introducing Federated Learning into Internet of Things ecosystems -- preliminary considerations",
+        "Tests of Machine Intelligence"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        false,
+        true,
+        true,
+        false
+      ],
+      "top5_titles_llm": [
+        "Tests of Machine Intelligence",
+        "Watershed of Artificial Intelligence: Human Intelligence, Machine Intelligence, and Biological Intelligence",
+        "Enterprise AI Canvas -- Integrating Artificial Intelligence into Business",
+        "A Definition of Artificial Intelligence",
+        "QAISim: A Toolkit for Modeling and Simulation of AI in Quantum Cloud Computing Environments"
+      ],
+      "top5_relevant_llm": [
+        false,
+        false,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "qid": "K1",
+      "category": "keyword",
+      "query": "smart contract blockchain",
+      "model": "vsm",
+      "model_name": "VSM (TF-IDF + Cosine)",
+      "AP_baseline": 0.7549673571905586,
+      "AP_llm": 0.6900742273121715,
+      "delta_AP": -0.06489312987838713,
+      "P10_baseline": 1.0,
+      "P10_llm": 0.8,
+      "delta_P10": -0.19999999999999996,
+      "expanded_baseline": "smart contract blockchain",
+      "expanded_llm": "smart contract blockchain blockchain smart contracts decentralized autonomous organizations",
+      "top5_titles_baseline": [
+        "Interacting with the Internet of Things using Smart Contracts and Blockchain Technologies",
+        "SoK: Security and Privacy of AI Agents for Blockchain",
+        "SmartOil: Blockchain and smart contract-based oil supply chain management",
+        "Digital Twins and Blockchain for IoT Management",
+        "Customer Data Sharing Platform: A Blockchain-Based Shopping Cart"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "Interacting with the Internet of Things using Smart Contracts and Blockchain Technologies",
+        "SoK: Security and Privacy of AI Agents for Blockchain",
+        "Decentralized &amp; Collaborative AI on Blockchain",
+        "SmartOil: Blockchain and smart contract-based oil supply chain management",
+        "BlendMAS: A BLockchain-ENabled Decentralized Microservices Architecture for Smart Public Safety"
+      ],
+      "top5_relevant_llm": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "qid": "K5",
+      "category": "keyword",
+      "query": "deep learning",
+      "model": "embedding",
+      "model_name": "Embedding (LSI / SVD-300)",
+      "AP_baseline": 0.3609938230344568,
+      "AP_llm": 0.2970871328872406,
+      "delta_AP": -0.06390669014721623,
+      "P10_baseline": 0.6,
+      "P10_llm": 0.5,
+      "delta_P10": -0.09999999999999998,
+      "expanded_baseline": "deep learning",
+      "expanded_llm": "deep learning artificial intelligence neural networks machine learning",
+      "top5_titles_baseline": [
+        "Deep Learning in Industrial Internet of Things: Potentials, Challenges, and Emerging Applications",
+        "QAISim: A Toolkit for Modeling and Simulation of AI in Quantum Cloud Computing Environments",
+        "Multi-agent Reinforcement Learning-based In-place Scaling Engine for Edge-cloud Systems",
+        "GitHub README: amusi/awesome-ai-awesomeness",
+        "Edge Intelligence: Paving the Last Mile of Artificial Intelligence with Edge Computing"
+      ],
+      "top5_relevant_baseline": [
+        true,
+        false,
+        false,
+        true,
+        true
+      ],
+      "top5_titles_llm": [
+        "An Introductory Review of Spiking Neural Network and Artificial Neural Network: From Biological Intelligence to Artificial Intelligence",
+        "Watershed of Artificial Intelligence: Human Intelligence, Machine Intelligence, and Biological Intelligence",
+        "From Statistical Relational to Neurosymbolic Artificial Intelligence: a Survey",
+        "Deep Learning in Industrial Internet of Things: Potentials, Challenges, and Emerging Applications",
+        "Edge Intelligence: Paving the Last Mile of Artificial Intelligence with Edge Computing"
+      ],
+      "top5_relevant_llm": [
+        true,
+        false,
+        true,
+        true,
+        true
+      ]
+    }
+  ]
+}

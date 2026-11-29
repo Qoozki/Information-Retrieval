@@ -1,0 +1,9 @@
+flask>=3.0
+numpy>=1.26
+scikit-learn>=1.4
+rank-bm25>=0.2.2
+nltk>=3.8
+symspellpy>=6.7
+ollama>=0.3
+# query_handler.py uses pkg_resources, which was removed from newer setuptools
+setuptools<81
